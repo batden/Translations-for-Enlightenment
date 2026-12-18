@@ -18,8 +18,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: enlightenment\n"
 "Report-Msgid-Bugs-To: enlightenment-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2026-12-02 11:58+0100\n"
-"PO-Revision-Date: 2026-12-02 12:13+0100\n"
+"POT-Creation-Date: 2026-12-18 10:07+0100\n"
+"PO-Revision-Date: 2026-12-18 12:41+0100\n"
 "Last-Translator: Philippe Jean Guillaumie <similar@orange.fr>\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -188,7 +188,7 @@ msgstr "Profil : basculement"
 #: src/bin/e_actions.c:3914 src/bin/e_actions.c:3919 src/bin/e_actions.c:3924
 #: src/bin/e_actions.c:3929 src/bin/e_actions.c:3935 src/bin/e_actions.c:3941
 #: src/bin/e_actions.c:3947 src/bin/e_actions.c:3953
-#: src/bin/e_comp_wl_extensions.c:2201 src/modules/shot/e_mod_main.c:366
+#: src/bin/e_comp_wl_extensions.c:2287 src/modules/shot/e_mod_main.c:366
 msgid "Window : Actions"
 msgstr "Fenêtres : actions"
 
@@ -772,7 +772,7 @@ msgstr "Afficher le menu des favoris"
 
 #: src/bin/e_actions.c:4006
 msgid "Show All Applications Menu"
-msgstr "Afficher le menu des applications"
+msgstr "Afficher le menu de toutes les applications"
 
 #: src/bin/e_actions.c:4008
 msgid "Show Clients Menu"
@@ -996,7 +996,7 @@ msgstr "Cachée"
 msgid "Title"
 msgstr "Titre"
 
-#: src/bin/e_comp_wl_extensions.c:2202
+#: src/bin/e_comp_wl_extensions.c:2288
 msgid "Toggle Keyboard Shortcuts Inhibited By Window"
 msgstr "(Dés)Activer les raccourcis clavier bloqués par la fenêtre"
 
@@ -1086,7 +1086,7 @@ msgstr ""
 #: src/bin/e_fm.c:10964 src/bin/e_fm_prop.c:769
 #: src/bin/e_import_config_dialog.c:360 src/bin/e_int_client_remember.c:358
 #: src/bin/e_int_client_remember.c:553 src/bin/e_int_config_comp_match.c:583
-#: src/bin/e_module.c:480 src/bin/e_sys.c:1161 src/bin/e_update.c:70
+#: src/bin/e_module.c:480 src/bin/e_sys.c:1201 src/bin/e_update.c:70
 #: src/bin/e_utils.c:412
 #: src/modules/conf_bindings/e_int_config_signalbindings.c:623
 #: src/modules/conf_bindings/e_int_config_swipebindings.c:677
@@ -1235,7 +1235,7 @@ msgstr "La configuration a été modifiée"
 #: src/modules/conf_bindings/e_mod_main.c:43 src/modules/conf/e_mod_main.c:278
 #: src/modules/conf_paths/e_mod_main.c:17
 #: src/modules/conf_performance/e_mod_main.c:17
-#: src/modules/cpufreq/e_mod_main.c:581 src/modules/mixer/e_mod_main.c:1076
+#: src/modules/cpufreq/e_mod_main.c:604 src/modules/mixer/e_mod_main.c:1076
 #: src/modules/syscon/e_mod_main.c:36
 msgid "Advanced"
 msgstr "Avancé"
@@ -1291,11 +1291,11 @@ msgstr "Préférences"
 msgid "Desktop %d,%d"
 msgstr "Bureau %d,%d"
 
-#: src/bin/e_desklock.c:235
+#: src/bin/e_desklock.c:236
 msgid "Error - no PAM support"
 msgstr "Erreur : aucun support de PAM"
 
-#: src/bin/e_desklock.c:236
+#: src/bin/e_desklock.c:237
 msgid ""
 "No PAM support was built into Enlightenment, so<ps/>desk locking is disabled."
 msgstr ""
@@ -2767,7 +2767,7 @@ msgstr "Demande de position"
 #: src/modules/conf/e_mod_main.c:101
 #: src/modules/conf_interaction/e_int_config_mouse.c:213
 #: src/modules/conf_shelves/e_int_config_shelf.c:149
-#: src/modules/cpufreq/e_mod_main.c:437 src/modules/cpufreq/e_mod_main.c:470
+#: src/modules/cpufreq/e_mod_main.c:460 src/modules/cpufreq/e_mod_main.c:493
 #: src/modules/everything/evry_gadget.c:511
 #: src/modules/everything/evry_gadget.c:683
 #: src/modules/everything/evry_plug_settings.c:183
@@ -3598,33 +3598,33 @@ msgstr "Paramètres de la barre d'outils"
 
 #: src/bin/e_int_toolbar_config.c:77 src/modules/xkbswitch/e_mod_config.c:1480
 msgid "Layout"
-msgstr "Présentation"
+msgstr "Disposition"
 
-#: src/bin/e_main.c:331
+#: src/bin/e_main.c:332
 msgid "Enlightenment cannot initialize Eina!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Eina !\n"
 
-#: src/bin/e_main.c:340
+#: src/bin/e_main.c:341
 msgid "Enlightenment could not create a logging domain!\n"
 msgstr "Enlightenment est incapable de créer un domaine de journalisation !\n"
 
-#: src/bin/e_main.c:404
+#: src/bin/e_main.c:405
 msgid "Enlightenment cannot initialize Eet!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Eet !\n"
 
-#: src/bin/e_main.c:413
+#: src/bin/e_main.c:414
 msgid "Enlightenment cannot initialize Ecore!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Ecore !\n"
 
-#: src/bin/e_main.c:434
+#: src/bin/e_main.c:435
 msgid "Enlightenment cannot initialize EFX!\n"
 msgstr "Enlightenment ne parvient pas à initialiser EFX !\n"
 
-#: src/bin/e_main.c:443
+#: src/bin/e_main.c:444
 msgid "Enlightenment cannot initialize EIO!\n"
 msgstr "Enlightenment ne parvient pas à initialiser EIO !\n"
 
-#: src/bin/e_main.c:455
+#: src/bin/e_main.c:456
 msgid ""
 "Enlightenment cannot set up an exit signal handler.\n"
 "Perhaps you are out of memory?"
@@ -3633,7 +3633,7 @@ msgstr ""
 "sortie.\n"
 "Êtes-vous à court de mémoire ?"
 
-#: src/bin/e_main.c:462
+#: src/bin/e_main.c:463
 msgid ""
 "Enlightenment cannot set up a HUP signal handler.\n"
 "Perhaps you are out of memory?"
@@ -3641,7 +3641,7 @@ msgstr ""
 "Enlightenment ne parvient pas à initialiser le gestionnaire de signal HUP.\n"
 "Êtes-vous à court de mémoire ?"
 
-#: src/bin/e_main.c:469
+#: src/bin/e_main.c:470
 msgid ""
 "Enlightenment cannot set up a USER signal handler.\n"
 "Perhaps you are out of memory?"
@@ -3650,31 +3650,31 @@ msgstr ""
 "UTILISATEUR.\n"
 "Êtes-vous à court de mémoire ?"
 
-#: src/bin/e_main.c:478
+#: src/bin/e_main.c:479
 msgid "Enlightenment cannot initialize Ecore_File!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Ecore_File !\n"
 
-#: src/bin/e_main.c:487
+#: src/bin/e_main.c:488
 msgid "Enlightenment cannot initialize Ecore_Con!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Ecore_Con !\n"
 
-#: src/bin/e_main.c:496
+#: src/bin/e_main.c:497
 msgid "Enlightenment cannot initialize Ecore_Ipc!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Ecore_Ipc !\n"
 
-#: src/bin/e_main.c:507
+#: src/bin/e_main.c:508
 msgid "Enlightenment cannot initialize Ecore_Evas!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Ecore_Evas !\n"
 
-#: src/bin/e_main.c:516
+#: src/bin/e_main.c:517
 msgid "Enlightenment cannot initialize Elementary!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Elementary !\n"
 
-#: src/bin/e_main.c:525
+#: src/bin/e_main.c:526
 msgid "Enlightenment cannot initialize Emotion!\n"
 msgstr "Enlightenment ne parvient pas à initialiser Emotion !\n"
 
-#: src/bin/e_main.c:539
+#: src/bin/e_main.c:540
 msgid ""
 "Enlightenment found ecore_evas doesn't support the Wayland SHM\n"
 "rendering in Evas. Please check your installation of Evas and\n"
@@ -3684,7 +3684,7 @@ msgstr ""
 "rendu Wayland SHM dans Evas. Vérifiez vos installations de Evas\n"
 "et Ecore, et qu'elles supportent le moteur de rendu Wayland SHM."
 
-#: src/bin/e_main.c:549
+#: src/bin/e_main.c:550
 msgid ""
 "Enlightenment found ecore_evas doesn't support the Software X11\n"
 "rendering in Evas. Please check your installation of Evas and\n"
@@ -3694,7 +3694,7 @@ msgstr ""
 "rendu logiciel X11 dans Evas. Vérifiez vos installations de Evas\n"
 "et Ecore, et qu'elles supportent le moteur de rendu logiciel X11."
 
-#: src/bin/e_main.c:558
+#: src/bin/e_main.c:559
 msgid ""
 "Enlightenment found ecore_evas doesn't support the Software Buffer\n"
 "rendering in Evas. Please check your installation of Evas and\n"
@@ -3704,11 +3704,11 @@ msgstr ""
 "logiciel en mémoire dans Evas. Vérifiez vos installations de Evas et\n"
 "Ecore, et qu'elles supportent le moteur de rendu logiciel en mémoire."
 
-#: src/bin/e_main.c:572
+#: src/bin/e_main.c:573
 msgid "Enlightenment cannot initialize E_Intl!\n"
 msgstr "Enlightenment ne parvient pas à initialiser E_Intl !\n"
 
-#: src/bin/e_main.c:583
+#: src/bin/e_main.c:584
 msgid ""
 "Enlightenment cannot initialize its emergency alert system.\n"
 "Have you set your DISPLAY variable?"
@@ -3716,7 +3716,7 @@ msgstr ""
 "Enlightenment ne parvient pas à initialiser son système d'alerte d'urgence.\n"
 "Avez-vous défini la variable d'environnement DISPLAY ?"
 
-#: src/bin/e_main.c:595
+#: src/bin/e_main.c:596
 msgid ""
 "Enlightenment cannot create directories in your home directory.\n"
 "Perhaps you have no home directory or the disk is full?"
@@ -3725,22 +3725,22 @@ msgstr ""
 "Peut-être n'avez-vous pas de répertoire personnel,\n"
 "ou que votre disque dur est plein ?"
 
-#: src/bin/e_main.c:605
+#: src/bin/e_main.c:606
 msgid "Enlightenment cannot set up its file registry system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de registre de "
 "fichiers.\n"
 
-#: src/bin/e_main.c:614
+#: src/bin/e_main.c:615
 msgid "Enlightenment cannot set up its config system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de configuration.\n"
 
-#: src/bin/e_main.c:660
+#: src/bin/e_main.c:661
 msgid "Enlightenment cannot set up its environment.\n"
 msgstr "Enlightenment ne parvient pas à initialiser son environnement.\n"
 
-#: src/bin/e_main.c:679
+#: src/bin/e_main.c:680
 msgid ""
 "Enlightenment cannot set up paths for finding files.\n"
 "Perhaps you are out of memory?"
@@ -3749,15 +3749,15 @@ msgstr ""
 "fichiers.\n"
 "Êtes-vous à court de mémoire ?"
 
-#: src/bin/e_main.c:746
+#: src/bin/e_main.c:747
 msgid "Enlightenment cannot set up its font system.\n"
 msgstr "Enlightenment ne parvient pas à initialiser son système de polices.\n"
 
-#: src/bin/e_main.c:759
+#: src/bin/e_main.c:760
 msgid "Enlightenment cannot set up its theme system.\n"
 msgstr "Enlightenment ne parvient pas à initialiser son système de thèmes.\n"
 
-#: src/bin/e_main.c:775
+#: src/bin/e_main.c:780
 msgid ""
 "Enlightenment cannot create a dbus session connection.\n"
 "At best this will break many things, at worst it will hard lock your "
@@ -3769,7 +3769,7 @@ msgstr ""
 "votre machine ne répondra plus du tout. Si vous êtes\n"
 "conscient des risques, exportez E_NO_DBUS_SESSION=1"
 
-#: src/bin/e_main.c:788
+#: src/bin/e_main.c:793
 msgid ""
 "Enlightenment cannot initialize the FDO desktop system.\n"
 "Perhaps you lack permissions on ~/.cache/efreet or are\n"
@@ -3779,27 +3779,27 @@ msgstr ""
 "Peut-être vous manque-t-il certaines permissions sur ~/.cache/efreet\n"
 "ou bien le système est à court de mémoire ou d'espace disque ?"
 
-#: src/bin/e_main.c:799
+#: src/bin/e_main.c:804
 msgid "Enlightenment cannot set up its intl system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système "
 "d'internationalisation.\n"
 
-#: src/bin/e_main.c:814
+#: src/bin/e_main.c:819
 msgid "Enlightenment cannot set up its actions system.\n"
 msgstr "Enlightenment ne parvient pas à initialiser son système d'actions.\n"
 
-#: src/bin/e_main.c:830
+#: src/bin/e_main.c:835
 msgid "Enlightenment cannot initialize the Privilege System access system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système d'accès système "
 "privilégié.\n"
 
-#: src/bin/e_main.c:839
+#: src/bin/e_main.c:844
 msgid "Enlightenment cannot set up its powersave modes.\n"
 msgstr "Enlightenment ne peut initialiser ses modes d'économie d'énergie.\n"
 
-#: src/bin/e_main.c:852
+#: src/bin/e_main.c:857
 msgid ""
 "Enlightenment set up window management for all the screens on your system\n"
 "failed. Perhaps another window manager is running?\n"
@@ -3807,129 +3807,129 @@ msgstr ""
 "Enlightenment ne peut être initialisé en tant que gestionnaire de fenêtres.\n"
 "Un autre gestionnaire de fenêtres est-il déjà lancé ?\n"
 
-#: src/bin/e_main.c:862
+#: src/bin/e_main.c:867
 msgid "Enlightenment cannot set up its pointer system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de pointeurs.\n"
 
-#: src/bin/e_main.c:872
+#: src/bin/e_main.c:877
 msgid "Enlightenment cannot set up its scale system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de mise à "
 "l'échelle.\n"
 
-#: src/bin/e_main.c:881
+#: src/bin/e_main.c:886
 msgid "Enlightenment cannot set up its init screen.\n"
 msgstr ""
 "Enlightenment ne parvient pas à configurer son écran d'initialisation.\n"
 
-#: src/bin/e_main.c:916
+#: src/bin/e_main.c:921
 msgid "Enlightenment cannot configure the backlight.\n"
 msgstr "Enlightenment ne parvient pas à configurer le rétroéclairage.\n"
 
-#: src/bin/e_main.c:924
+#: src/bin/e_main.c:929
 msgid "Enlightenment cannot configure the DPMS settings.\n"
 msgstr "Enlightenment ne parvient pas à configurer les paramètres de DPMS.\n"
 
-#: src/bin/e_main.c:933
+#: src/bin/e_main.c:938
 msgid "Enlightenment cannot set up its desk locking system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de verrouillage de "
 "bureau.\n"
 
-#: src/bin/e_main.c:953
+#: src/bin/e_main.c:958
 msgid "Enlightenment cannot initialize the System Command system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser le système System Command.\n"
 
-#: src/bin/e_main.c:962
+#: src/bin/e_main.c:967
 msgid "Enlightenment cannot set up its exec system.\n"
 msgstr "Enlightenment ne parvient pas à initialiser son système d'exécution.\n"
 
-#: src/bin/e_main.c:974
+#: src/bin/e_main.c:979
 msgid "Enlightenment cannot initialize the File manager.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son gestionnaire de fichiers.\n"
 
-#: src/bin/e_main.c:983
+#: src/bin/e_main.c:988
 msgid "Enlightenment cannot set up its msg system.\n"
 msgstr "Enlightenment ne parvient pas à initialiser son système de messages.\n"
 
-#: src/bin/e_main.c:992
+#: src/bin/e_main.c:997
 msgid "Enlightenment cannot set up its grab input handling system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de périphériques "
 "d'entrée.\n"
 
-#: src/bin/e_main.c:1001 src/bin/e_main.c:1143
+#: src/bin/e_main.c:1006 src/bin/e_main.c:1148
 msgid "Enlightenment cannot set up its module system.\n"
 msgstr "Enlightenment ne parvient pas à initialiser son système de modules.\n"
 
-#: src/bin/e_main.c:1010
+#: src/bin/e_main.c:1015
 msgid "Enlightenment cannot setup remember settings.\n"
 msgstr ""
 "Enlightenment ne parvient pas à configurer les paramètres de mémorisation.\n"
 
-#: src/bin/e_main.c:1019
+#: src/bin/e_main.c:1024
 msgid "Enlightenment cannot set up its gadget control system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de contrôle de "
 "gadgets.\n"
 
-#: src/bin/e_main.c:1028
+#: src/bin/e_main.c:1033
 msgid "Enlightenment cannot set up its toolbars.\n"
 msgstr "Enlightenment ne parvient pas à initialiser ses barres d'outils.\n"
 
-#: src/bin/e_main.c:1037
+#: src/bin/e_main.c:1042
 msgid "Enlightenment cannot set up its desktop background system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de fond d'écran.\n"
 
-#: src/bin/e_main.c:1046
+#: src/bin/e_main.c:1051
 msgid "Enlightenment cannot configure the mouse settings.\n"
 msgstr "Enlightenment ne parvient pas à configurer les paramètres de souris.\n"
 
-#: src/bin/e_main.c:1054
+#: src/bin/e_main.c:1059
 msgid "Enlightenment cannot set up its bindings system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de raccourcis.\n"
 
-#: src/bin/e_main.c:1063
+#: src/bin/e_main.c:1068
 msgid "Enlightenment cannot initialize the Thumbnailing system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de vignettes.\n"
 
-#: src/bin/e_main.c:1072
+#: src/bin/e_main.c:1077
 msgid "Enlightenment cannot initialize the Icon Cache system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser le système de cache d'icônes.\n"
 
-#: src/bin/e_main.c:1081
+#: src/bin/e_main.c:1086
 msgid "Enlightenment cannot initialize the Update system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système d'actualisation.\n"
 
-#: src/bin/e_main.c:1090
+#: src/bin/e_main.c:1095
 msgid "Enlightenment cannot initialize its desktop environment.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son environnement de bureau.\n"
 
-#: src/bin/e_main.c:1099
+#: src/bin/e_main.c:1104
 msgid "Enlightenment cannot set up its order file system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de classement de "
 "fichiers.\n"
 
-#: src/bin/e_main.c:1151 src/modules/wizard/e_wizard.c:264
+#: src/bin/e_main.c:1156 src/modules/wizard/e_wizard.c:264
 msgid "Welcome to Enlightenment"
 msgstr "Bienvenue dans Enlightenment"
 
-#: src/bin/e_main.c:1299
+#: src/bin/e_main.c:1306
 #, c-format
 msgid "Version: %s\n"
 msgstr "Version : %s\n"
 
-#: src/bin/e_main.c:1308
+#: src/bin/e_main.c:1315
 #, c-format
 msgid ""
 "Options:\n"
@@ -3987,7 +3987,7 @@ msgstr ""
 "pour vous.\n"
 "  -version\n"
 
-#: src/bin/e_main.c:1362
+#: src/bin/e_main.c:1369
 msgid ""
 "You are executing enlightenment directly. This is\n"
 "bad. Please do not execute the \"enlightenment\"\n"
@@ -4003,16 +4003,34 @@ msgstr ""
 "des chemins, et de la gestion de tout autre service\n"
 "nécessaire avant le lancement de Enlightenment.\n"
 
-#: src/bin/e_main.c:1630
+#: src/bin/e_main.c:1388
+msgid "Previous X11 fatal error."
+msgstr "Erreur fatale de X11 précédente."
+
+#: src/bin/e_main.c:1389
+msgid ""
+"You previous login session was terminated<br>prematurely because the X "
+"Server itself crashed<br>or was killed off, preventing Enlightenment "
+"from<br>restarting or recovering. You may want to<br>investigate your X11 "
+"logs or other system logs<br>to find out why this may have happend, but it "
+"was<br>not due to Enlightenment crashing."
+msgstr ""
+"Votre session précédente a été interrompue prématurément<br>car le serveur X "
+"lui-même a planté ou a été tué,<br>empêchant le rétablissement ou la relance "
+"d'Enlightenment.<br>Vous pouvez consulter les journaux X11 ou d'autres "
+"journaux système<br>pour déterminer la cause de ce problème, mais celui-"
+"ci<br>n'était pas dû à un plantage d'Enlightenment."
+
+#: src/bin/e_main.c:1645
 msgid "Enlightenment cannot create a compositor.\n"
 msgstr "Enlightenment est incapable de créer un compositeur.\n"
 
-#: src/bin/e_main.c:1643
+#: src/bin/e_main.c:1658
 msgid "Enlightenment cannot set up its dnd system.\n"
 msgstr ""
 "Enlightenment ne parvient pas à initialiser son système de glisser-déposer.\n"
 
-#: src/bin/e_main.c:1845
+#: src/bin/e_main.c:1860
 #, c-format
 msgid ""
 "Enlightenment crashed early on start and has<ps/>been restarted. There was "
@@ -4023,11 +4041,11 @@ msgstr ""
 "module %s qui est à l'origine de<ps/>l'erreur a été désactivé. Il ne sera "
 "pas rechargé."
 
-#: src/bin/e_main.c:1850 src/bin/e_main.c:1866
+#: src/bin/e_main.c:1865 src/bin/e_main.c:1881
 msgid "Enlightenment crashed early on start and has been restarted"
 msgstr "Enlightenment a planté en phase d'initialisation et a été relancé"
 
-#: src/bin/e_main.c:1851
+#: src/bin/e_main.c:1866
 #, c-format
 msgid ""
 "Enlightenment crashed early on start and has been restarted.<ps/>There was "
@@ -4038,7 +4056,7 @@ msgstr ""
 "module nommé %s est à l'origine de l'erreur.<ps/><ps/> Ce module a été "
 "désactivé et ne sera pas rechargé."
 
-#: src/bin/e_main.c:1859
+#: src/bin/e_main.c:1874
 msgid ""
 "Enlightenment crashed early on start and has<ps/>been restarted. All modules "
 "have been disabled<ps/>and will not be loaded to help remove any problem<ps/"
@@ -4051,7 +4069,7 @@ msgstr ""
 "dialogue de configuration des modules vous permettra<ps/>de recharger vos "
 "modules.\n"
 
-#: src/bin/e_main.c:1867
+#: src/bin/e_main.c:1882
 msgid ""
 "Enlightenment crashed early on start and has been restarted.<ps/>All modules "
 "have been disabled and will not be loaded to help<ps/>remove any problem "
@@ -4277,7 +4295,7 @@ msgstr "Auto-masquage"
 msgid "Refresh"
 msgstr "Rafraîchir"
 
-#: src/bin/e_sys.c:964
+#: src/bin/e_sys.c:1004
 #, c-format
 msgid ""
 "Logout is taking too long.<ps/>Some applications refuse to close.<ps/>Do you "
@@ -4289,27 +4307,27 @@ msgstr ""
 ">sans attendre la fermeture des applications ?<ps/><ps/>Déconnexion "
 "automatique dans %d secondes."
 
-#: src/bin/e_sys.c:1023
+#: src/bin/e_sys.c:1063
 msgid "Logout problems"
 msgstr "La fermeture de session pose problème"
 
-#: src/bin/e_sys.c:1026
+#: src/bin/e_sys.c:1066
 msgid "Logout now"
 msgstr "Fermer à l'instant la session"
 
-#: src/bin/e_sys.c:1028
+#: src/bin/e_sys.c:1068
 msgid "Wait longer"
 msgstr "Attendre plus longtemps"
 
-#: src/bin/e_sys.c:1030
+#: src/bin/e_sys.c:1070
 msgid "Cancel Logout"
 msgstr "Annuler la fermeture de session"
 
-#: src/bin/e_sys.c:1110
+#: src/bin/e_sys.c:1150
 msgid "Enlightenment is busy with another request"
 msgstr "Enlightenment est occupé à traiter une autre demande"
 
-#: src/bin/e_sys.c:1115
+#: src/bin/e_sys.c:1155
 msgid ""
 "Logging out.<ps/>You cannot perform other system actions<ps/>once a logout "
 "has begun."
@@ -4317,7 +4335,7 @@ msgstr ""
 "Fermeture de session en cours.<ps/>Vous ne pouvez pas effectuer d'autres "
 "actions système<ps/>pendant cette phase."
 
-#: src/bin/e_sys.c:1122
+#: src/bin/e_sys.c:1162
 msgid ""
 "Powering off.<ps/>You cannot perform any other system actions<ps/>once a "
 "shutdown has been started."
@@ -4325,7 +4343,7 @@ msgstr ""
 "Arrêt en cours.<ps/>Vous ne pouvez pas effectuer d'autres actions système<ps/"
 ">pendant cette phase."
 
-#: src/bin/e_sys.c:1128
+#: src/bin/e_sys.c:1168
 msgid ""
 "Resetting.<ps/>You cannot perform any other system actions<ps/>once a reboot "
 "has begun."
@@ -4333,7 +4351,7 @@ msgstr ""
 "Redémarrage en cours.<ps/>Vous ne pouvez pas effectuer d'autres actions "
 "système<ps/>pendant cette phase."
 
-#: src/bin/e_sys.c:1134
+#: src/bin/e_sys.c:1174
 msgid ""
 "Suspending.<ps/>You cannot perform any other system actions<ps/>until "
 "suspend is complete."
@@ -4341,7 +4359,7 @@ msgstr ""
 "Mise en veille en cours.<ps/>Vous ne pouvez pas effectuer d'autres actions "
 "système<ps/>pendant cette phase."
 
-#: src/bin/e_sys.c:1140
+#: src/bin/e_sys.c:1180
 msgid ""
 "Hibernating.<ps/>You cannot perform any other system actions<ps/>until "
 "hibernation is complete."
@@ -4349,7 +4367,7 @@ msgstr ""
 "Mise en hibernation en cours.<ps/>Vous ne pouvez pas effectuer d'autres "
 "actions système<ps/>pendant cette phase."
 
-#: src/bin/e_sys.c:1146
+#: src/bin/e_sys.c:1186
 msgid ""
 "Hiybrid Susspending.<ps/>You cannot perform any other system actions<ps/"
 ">until hybrid susspend is complete."
@@ -4357,7 +4375,7 @@ msgstr ""
 "Mise en veille hybride en cours.<ps/>Vous ne pouvez pas effectuer d'autres "
 "actions système<ps/>pendant cette phase."
 
-#: src/bin/e_sys.c:1152
+#: src/bin/e_sys.c:1192
 msgid ""
 "Suspending then hibernating.<ps/>You cannot perform any other system "
 "actions<ps/>until suspend then hibernate is complete."
@@ -4365,7 +4383,7 @@ msgstr ""
 "Mise en veille puis hibernation en cours.<ps/>Vous ne pouvez pas effectuer "
 "d'autres actions système<ps/>pendant cette phase."
 
-#: src/bin/e_sys.c:1158
+#: src/bin/e_sys.c:1198
 msgid "EEK! This should not happen"
 msgstr "ARGH ! ça ne devrait pas se produire…"
 
@@ -5181,11 +5199,11 @@ msgstr "Presse-papiers"
 
 #: src/modules/clipboard/e_mod_config.c:109
 msgid " Use Copy (Ctrl-C)"
-msgstr " Utiliser le tampon du presse-papiers"
+msgstr " Utiliser le tampon du presse-papiers (Ctrl+C)"
 
 #: src/modules/clipboard/e_mod_config.c:112
 msgid " Use Primary (Selection)"
-msgstr " Utiliser le tampon primaire"
+msgstr " Utiliser la sélection primaire"
 
 #: src/modules/clipboard/e_mod_config.c:118
 msgid "History"
@@ -6218,7 +6236,7 @@ msgstr "Authentification"
 
 #: src/modules/conf_display/e_int_config_desklock.c:324
 msgid "Lock after blanking"
-msgstr "Le verrouillage suit l'activation de l'écran de veille après"
+msgstr "Le verrouillage suit l'extinction de l'écran après"
 
 #: src/modules/conf_display/e_int_config_desklock.c:329
 #: src/modules/conf_display/e_int_config_screensaver.c:205
@@ -6950,7 +6968,7 @@ msgid "Suspend Mode"
 msgstr "Mode de mise en veille"
 
 #: src/modules/conf_performance/e_mod_main.c:18
-#: src/modules/cpufreq/e_mod_config.c:72 src/modules/cpufreq/e_mod_main.c:342
+#: src/modules/cpufreq/e_mod_config.c:72 src/modules/cpufreq/e_mod_main.c:365
 msgid "Performance"
 msgstr "Performance"
 
@@ -7016,7 +7034,7 @@ msgstr "Sorties"
 
 #: src/modules/conf_randr/e_int_config_randr2.c:872
 msgid "Laptop lid"
-msgstr "Écran du portable"
+msgstr "Capot du portable"
 
 #: src/modules/conf_randr/e_int_config_randr2.c:928
 msgid "Ignore Disconnect"
@@ -7808,16 +7826,15 @@ msgstr "Cliquer focalise la fenêtre"
 
 #: src/modules/conf_window_manipulation/e_int_config_focus.c:367
 msgid "Refocus last window on desktop switch"
-msgstr "Refocaliser la dernière fenêtre lors d'un changement de bureau"
+msgstr "Restaurer la dernière fenêtre active lors d'un changement de bureau"
 
 #: src/modules/conf_window_manipulation/e_int_config_focus.c:370
 msgid "Allow focusing of sticky windows when reverting focus"
-msgstr ""
-"Permettre la focalisation des fenêtres ancrées quand le focus est rétabli"
+msgstr "Autoriser le retour du focus vers des fenêtres ancrées"
 
 #: src/modules/conf_window_manipulation/e_int_config_focus.c:373
 msgid "Focus last focused window on lost focus"
-msgstr "Focaliser la dernière fenêtre focalisée si perte de focus"
+msgstr "Focaliser la dernière fenêtre active si perte de focus"
 
 #: src/modules/conf_window_manipulation/e_int_config_window_display.c:47
 #: src/modules/conf_window_manipulation/e_mod_main.c:18
@@ -7848,7 +7865,7 @@ msgstr "Afficher les informations"
 #: src/modules/conf_window_manipulation/e_int_config_window_display.c:156
 #: src/modules/conf_window_manipulation/e_int_config_window_display.c:167
 msgid "Follows the window"
-msgstr "Suivi de la fenêtre"
+msgstr "Les informations suivent la fenêtre"
 
 #: src/modules/conf_window_manipulation/e_int_config_window_display.c:163
 msgid "Resize Geometry"
@@ -7960,15 +7977,15 @@ msgstr "Garder les fenêtres dans les limites de l'écran visible"
 
 #: src/modules/conf_window_manipulation/e_int_config_window_display.c:298
 msgid "Allow windows partly out of the visual screen limits"
-msgstr "Autoriser les fenêtres en partie hors des limites d'affichage"
+msgstr "Autoriser les fenêtres en partie hors limites de l'écran visible"
 
 #: src/modules/conf_window_manipulation/e_int_config_window_display.c:301
 msgid "Allow windows completely out of visual screen limits"
-msgstr "Autoriser les fenêtres entièrement en dehors des limites d'affichage"
+msgstr "Autoriser les fenêtres entièrement hors limites de l'écran visible"
 
 #: src/modules/conf_window_manipulation/e_int_config_window_display.c:304
 msgid "Screen Limits"
-msgstr "Limites d'affichage"
+msgstr "Limites d'écran"
 
 #: src/modules/conf_window_manipulation/e_int_config_window_geometry.c:65
 #: src/modules/conf_window_manipulation/e_mod_main.c:20
@@ -8224,15 +8241,15 @@ msgstr "Convertible"
 msgid "Cpu Frequency Control Settings"
 msgstr "Paramètres du contrôle de fréquence du processeur"
 
-#: src/modules/cpufreq/e_mod_config.c:69 src/modules/cpufreq/e_mod_main.c:339
+#: src/modules/cpufreq/e_mod_config.c:69 src/modules/cpufreq/e_mod_main.c:362
 msgid "Powersave"
 msgstr "Powersave"
 
-#: src/modules/cpufreq/e_mod_config.c:70 src/modules/cpufreq/e_mod_main.c:340
+#: src/modules/cpufreq/e_mod_config.c:70 src/modules/cpufreq/e_mod_main.c:363
 msgid "Balanced Low"
 msgstr "Équilibré bas"
 
-#: src/modules/cpufreq/e_mod_config.c:71 src/modules/cpufreq/e_mod_main.c:341
+#: src/modules/cpufreq/e_mod_config.c:71 src/modules/cpufreq/e_mod_main.c:364
 msgid "Balanced Hi"
 msgstr "Équilibré haut"
 
@@ -8249,11 +8266,11 @@ msgstr "Bas niveau de puissance"
 msgid "Update Interval"
 msgstr "Intervalle d'actualisation"
 
-#: src/modules/cpufreq/e_mod_main.c:280
+#: src/modules/cpufreq/e_mod_main.c:303
 msgid "Cpufreq"
 msgstr "Cpufreq"
 
-#: src/modules/cpufreq/e_mod_main.c:583
+#: src/modules/cpufreq/e_mod_main.c:606
 msgid "CPU Frequency"
 msgstr "Fréquence du CPU"
 
@@ -9143,7 +9160,7 @@ msgstr "Source sélectionnée"
 
 #: src/modules/ibar/e_mod_config.c:127
 msgid "Icon Labels"
-msgstr "Description de l'icône"
+msgstr "Libellés des icônes"
 
 #: src/modules/ibar/e_mod_config.c:128
 msgid "Show icon label"
@@ -10705,7 +10722,7 @@ msgstr "Paramètres du clavier virtuel"
 
 #: src/modules/vkbd/e_kbd_cfg.c:91
 msgid "Layout Mode"
-msgstr "Mode de présentation"
+msgstr "Mode de disposition"
 
 #: src/modules/vkbd/e_kbd_cfg.c:114
 msgid "Dictionary"
@@ -10766,7 +10783,7 @@ msgstr "Déplacer le pointeur lors de la sélection"
 
 #: src/modules/winlist/e_int_config_winlist.c:226
 msgid "Warp mouse at end"
-msgstr "Déplacer le pointeur à la fin"
+msgstr "Déplacer le pointeur après commutation"
 
 #: src/modules/winlist/e_int_config_winlist.c:230
 msgid "Disable mouse warp on directional focus change"
@@ -10778,7 +10795,7 @@ msgstr "Basculer vers le bureau"
 
 #: src/modules/winlist/e_int_config_winlist.c:236
 msgid "Move to current desk after switch"
-msgstr "Déplacer vers le bureau actuel après avoir basculé"
+msgstr "Déplacer vers le bureau actuel après commutation"
 
 #: src/modules/winlist/e_int_config_winlist.c:240
 msgid "Selecting"
