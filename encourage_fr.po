@@ -7,9 +7,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: encourage\n"
-"Report-Msgid-Bugs-To: enlightenment-devel@lists.sourceforge.net\n"
-"POT-Creation-Date: 2026-11-30 02:42+0000\n"
-"PO-Revision-Date: 2026-12-13 12:25+0100\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 12:50+0000\n"
+"PO-Revision-Date: 2026-12-22 12:26+0100\n"
 "Last-Translator: Philippe Jean Guillaumie <similar@orange.fr>\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -27,136 +27,195 @@ msgstr "Encourage"
 msgid "Browse Enlightenment settings"
 msgstr "Parcourir les paramètres de Enlightenment"
 
-#: src/module/encourage_module.c:21 src/module/encourage_module.c:36
-#: src/ui/encourage_browser.c:1082
-msgid "Encourage Settings"
-msgstr "Paramètres d'Encourage"
+#: src/module/encourage_module.c:112
+msgid "Launch"
+msgstr "Lancer"
 
-#: src/registry/encourage_registry.c:158
+#: src/module/encourage_module.c:112 src/module/encourage_module.c:265
+msgid "Settings Panel"
+msgstr "Panneau de contrôle"
+
+#: src/module/encourage_module.c:227 src/registry/encourage_registry.c:111
+#: src/ui/panels/screen/encourage_screen_pane.c:329
+msgid "Wallpaper"
+msgstr "Fond d'écran"
+
+#: src/module/encourage_module.c:227 src/registry/encourage_registry.c:113
+msgid "Theme"
+msgstr "Thème"
+
+#: src/module/encourage_module.c:227
+msgid "Palette"
+msgstr "Palette"
+
+#: src/module/encourage_module.c:236
+msgid "Screen Setup"
+msgstr "Affichage"
+
+#: src/module/encourage_module.c:236 src/registry/encourage_registry.c:115
+msgid "Scaling"
+msgstr "Mise à l'échelle"
+
+#: src/module/encourage_module.c:236
+#: src/ui/panels/appearance/encourage_appearance_compositor_pane.c:237
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2355
+msgid "Compositor"
+msgstr "Compositeur"
+
+#: src/module/encourage_module.c:269
+#: src/ui/panels/windows/encourage_windows_pane.c:916
+msgid "Appearance"
+msgstr "Apparence"
+
+#: src/module/encourage_module.c:272
+msgid "Displays"
+msgstr "Écrans"
+
+#: src/registry/encourage_registry.c:110 src/registry/encourage_registry.c:112
+#: src/registry/encourage_registry.c:114
+msgid "Look"
+msgstr "Aspect"
+
+#: src/registry/encourage_registry.c:117
+msgid "Input"
+msgstr "Entrée"
+
+#: src/registry/encourage_registry.c:118
+msgid "Swipe Bindings"
+msgstr "Raccourcis de balayage"
+
+#: src/registry/encourage_registry.c:240
 msgid "charge percentage laptop"
-msgstr "charge pourcentage portable"
+msgstr "pourcentage charge portable"
 
-#: src/registry/encourage_registry.c:159
+#: src/registry/encourage_registry.c:241
 msgid "environment PATH variables"
-msgstr "environnement PATH variables"
+msgstr "environnement variables PATH"
 
-#: src/registry/encourage_registry.c:160
+#: src/registry/encourage_registry.c:242
 msgid "sleep suspend hibernate idle"
 msgstr "sommeil veille hibernation inactif"
 
-#: src/registry/encourage_registry.c:161
+#: src/registry/encourage_registry.c:243
 msgid "palette colours accent"
-msgstr "palette couleurs accentuation"
+msgstr "couleurs palette accentuation"
 
-#: src/registry/encourage_registry.c:162
+#: src/registry/encourage_registry.c:244
 msgid "compositor animation effects shadows transparency rendering"
-msgstr "compositeur animation effets ombres transparence rendu"
+msgstr "compositeur effets animation transparence ombres rendu"
 
-#: src/registry/encourage_registry.c:163
+#: src/registry/encourage_registry.c:245
 msgid "DPI HiDPI zoom resolution text size"
-msgstr "DPI HiDPI zoom résolution texte taille"
+msgstr "DPI HiDPI zoom résolution taille texte"
 
-#: src/registry/encourage_registry.c:164
+#: src/registry/encourage_registry.c:246
 msgid "desktop background image picture"
-msgstr "bureau fond image photo"
+msgstr "image fond bureau photo"
 
-#: src/registry/encourage_registry.c:165
+#: src/registry/encourage_registry.c:247
 msgid "browser email mail terminal file associations MIME"
-msgstr "navigateur courriel courrier terminal fichier associations MIME"
+msgstr "navigateur courriel terminal courrier association fichier MIME"
 
-#: src/registry/encourage_registry.c:166
+#: src/registry/encourage_registry.c:248
 msgid "dock launcher pinned shortcuts"
-msgstr "dock lanceur épinglage raccourcis"
+msgstr "lanceur dock épinglage raccourcis"
 
-#: src/registry/encourage_registry.c:167
+#: src/registry/encourage_registry.c:249
 msgid "autostart login launch"
-msgstr "démarrage ouverture lanceur"
+msgstr "démarrage ouverture lancer"
 
-#: src/registry/encourage_registry.c:168 src/registry/encourage_registry.c:170
+#: src/registry/encourage_registry.c:250 src/registry/encourage_registry.c:252
 msgid "network Wi-Fi wireless ethernet internet"
 msgstr "réseau WI-Fi sans-fil filaire internet"
 
-#: src/registry/encourage_registry.c:169
+#: src/registry/encourage_registry.c:251
 msgid "audio sound volume speakers microphone"
-msgstr "audio son volume hauts-parleurs micro"
+msgstr "audio volume son hauts-parleurs micro"
 
-#: src/registry/encourage_registry.c:171
+#: src/registry/encourage_registry.c:253
 msgid "panel taskbar dock"
 msgstr "panneau tâches dock"
 
-#: src/registry/encourage_registry.c:172
+#: src/registry/encourage_registry.c:254
 msgid "hotkeys keyboard shortcuts"
 msgstr "raccourcis clavier"
 
-#: src/registry/encourage_registry.c:173
+#: src/registry/encourage_registry.c:255
 msgid "pointer cursor touchpad scrolling acceleration"
 msgstr "pointeur curseur pavé défilement accélération"
 
-#: src/registry/encourage_registry.c:174
-msgid "keyboard layout input language"
-msgstr "agencement entrée langue"
+#: src/registry/encourage_registry.c:256
+msgid "touchpad gestures multitouch finger swipe"
+msgstr "gestes pavé multi-touch balayage doigt"
 
-#: src/registry/encourage_registry.c:175
+#: src/registry/encourage_registry.c:257
+msgid "keyboard layout input language"
+msgstr "agencement langue entrée"
+
+#: src/registry/encourage_registry.c:258
 msgid "monitor blanking DPMS standby sleep"
 msgstr "extinction DPMS veille sommeil"
 
-#: src/registry/encourage_registry.c:176
+#: src/registry/encourage_registry.c:259
 msgid "display monitor resolution refresh rate rotation"
 msgstr "affichage moniteur résolution rafraîchissement fréquence rotation"
 
-#: src/registry/encourage_registry.c:177
+#: src/registry/encourage_registry.c:260
 msgid "workspace workspaces desktops pager"
-msgstr "espace de travail bureaux miniature des bureaux"
+msgstr "espace bureaux miniatures"
 
-#: src/registry/encourage_registry.c:178
+#: src/registry/encourage_registry.c:261
 msgid "snap tile layouts"
-msgstr "réarranger pavage dispositions"
+msgstr "réarranger dispositions pavage"
 
-#: src/ui/encourage_browser.c:292
+#: src/ui/encourage_browser.c:303
 #, c-format
 msgid "%s — %s"
 msgstr "%s — %s"
 
-#: src/ui/encourage_browser.c:428
-msgid "›"
-msgstr "›"
+#: src/ui/encourage_browser.c:548
+msgid "Search results"
+msgstr "Résultats de la recherche"
 
-#: src/ui/encourage_browser.c:452
+#: src/ui/encourage_browser.c:549
 msgid "Settings"
 msgstr "Configuration"
 
-#: src/ui/encourage_browser.c:1125
+#: src/ui/encourage_browser.c:892
+msgid "No settings match your search."
+msgstr "Aucun paramètre ne correspond à votre recherche."
+
+#: src/ui/encourage_browser.c:1030
+msgid "Overview"
+msgstr "Aperçu"
+
+#: src/ui/encourage_browser.c:1045
+msgid "Category overview"
+msgstr "Aperçu des catégories"
+
+#: src/ui/encourage_browser.c:1476
+msgid "‹ Back"
+msgstr "‹ Retour"
+
+#: src/ui/encourage_browser.c:1500
+msgid "All Settings"
+msgstr "Tous les paramètres"
+
+#: src/ui/encourage_browser.c:1557
 msgid "Search settings"
 msgstr "Rechercher des paramètres"
 
-#: src/ui/encourage_browser.c:1132
-msgid "No settings found."
-msgstr "Paramètres introuvables."
+#: src/ui/encourage_browser.c:1623
+msgid "Encourage Settings"
+msgstr "Paramètres d'Encourage"
 
-#: src/ui/encourage_welcome.c:21
-msgid ""
-"<align=left><font_size=18><b>Enlightenment Settings</b></font_size></align>"
-msgstr ""
-"<align=left><font_size=18><b>Configuration d'Enlightenment</b></font_size></"
-"align>"
+#: src/ui/encourage_browser.c:1677
+msgid "This setting is unavailable."
+msgstr "Ce paramètre est indisponible."
 
-#: src/ui/encourage_welcome.c:27
-msgid ""
-"<align=left>Choose a category on the left to make Enlightenment your own. "
-"Personalize your desktop, set up your displays, and choose how your "
-"applications behave.</align>"
-msgstr ""
-"<align=left>Choisissez une catégorie à gauche pour personnaliser "
-"Enlightenment selon votre goût. Personnalisez votre bureau, configurez vos "
-"écrans et choisissez le comportement de vos applications.</align>"
-
-#: src/ui/encourage_welcome.c:49
-msgid ""
-"<align=left>Copyright &copy; 2000-2026, by the Enlightenment Development "
-"Team.<br/>All rights reserved.</align>"
-msgstr ""
-"<align=left>Copyright &copy; 2000-2026, par l'équipe de développement de "
-"Enlightenment.<br/>Tous droits réservés.</align>"
+#: src/ui/encourage_browser.c:1696
+msgid "Opening setting…"
+msgstr "Ouverture du paramètre…"
 
 #: src/ui/panels/advanced/encourage_advanced_pane.c:41
 msgid "Application process priority"
@@ -164,9 +223,9 @@ msgstr "Priorité du processus de l'application"
 
 #: src/ui/panels/advanced/encourage_advanced_pane.c:41
 #: src/ui/panels/input/encourage_input_pane.c:176
-#: src/ui/panels/screen/encourage_screen_pane.c:520
-#: src/ui/panels/screen/encourage_screen_pane.c:522
-#: src/ui/panels/screen/encourage_screen_pane.c:1590
+#: src/ui/panels/screen/encourage_screen_pane.c:521
+#: src/ui/panels/screen/encourage_screen_pane.c:523
+#: src/ui/panels/screen/encourage_screen_pane.c:2376
 #, c-format
 msgid "%1.0f"
 msgstr "%1.0f"
@@ -215,8 +274,8 @@ msgstr "Délai"
 #: src/ui/panels/advanced/encourage_advanced_pane.c:205
 #: src/ui/panels/advanced/encourage_cpu_frequency_pane.c:98
 #: src/ui/panels/file_manager/encourage_file_manager_pane.c:327
-#: src/ui/panels/screen/encourage_screen_pane.c:80
-#: src/ui/panels/screen/encourage_screen_pane.c:1683
+#: src/ui/panels/screen/encourage_screen_pane.c:81
+#: src/ui/panels/screen/encourage_screen_pane.c:2470
 #: src/ui/panels/windows/encourage_windows_pane.c:232
 #: src/ui/panels/windows/encourage_windows_pane.c:811
 #, c-format
@@ -257,8 +316,9 @@ msgstr "Mode minimum"
 #: src/ui/panels/advanced/encourage_advanced_pane.c:192
 #: src/ui/panels/advanced/encourage_advanced_pane.c:203
 #: src/ui/panels/appearance/encourage_appearance_fonts_pane.c:347
-#: src/ui/panels/appearance/encourage_appearance_pane.c:202
-#: src/ui/panels/screen/encourage_screen_pane.c:533
+#: src/ui/panels/appearance/encourage_appearance_pane.c:203
+#: src/ui/panels/screen/encourage_screen_pane.c:534
+#: src/ui/panels/screen/encourage_screen_pane.c:2306
 #: src/ui/panels/windows/encourage_windows_pane.c:437
 #: src/ui/panels/windows/encourage_windows_pane.c:449
 #: src/ui/panels/windows/encourage_windows_pane.c:459
@@ -298,10 +358,10 @@ msgstr "Mode maximum"
 #: src/ui/panels/advanced/encourage_advanced_pane.c:209
 #: src/ui/panels/advanced/encourage_advanced_pane.c:211
 #: src/ui/panels/advanced/encourage_battery_pane.c:139
-#: src/ui/panels/screen/encourage_screen_pane.c:74
-#: src/ui/panels/screen/encourage_screen_pane.c:77
-#: src/ui/panels/screen/encourage_screen_pane.c:160
-#: src/ui/panels/screen/encourage_screen_pane.c:178
+#: src/ui/panels/screen/encourage_screen_pane.c:75
+#: src/ui/panels/screen/encourage_screen_pane.c:78
+#: src/ui/panels/screen/encourage_screen_pane.c:161
+#: src/ui/panels/screen/encourage_screen_pane.c:179
 #: src/ui/panels/windows/encourage_windows_pane.c:325
 #, c-format
 msgid "%1.0f s"
@@ -319,15 +379,15 @@ msgstr "Impossible d'enregistrer les variables d'environnement."
 #: src/ui/panels/advanced/encourage_signal_bindings_pane.c:118
 #: src/ui/panels/appearance/encourage_appearance_compositor_pane.c:198
 #: src/ui/panels/appearance/encourage_appearance_palette_pane.c:158
-#: src/ui/panels/appearance/encourage_appearance_pane.c:401
+#: src/ui/panels/appearance/encourage_appearance_pane.c:653
 #: src/ui/panels/applications/encourage_applications_defaults_pane.c:178
 #: src/ui/panels/applications/encourage_applications_ordered_pane.c:219
 #: src/ui/panels/file_manager/encourage_file_manager_pane.c:201
 #: src/ui/panels/file_manager/encourage_file_manager_pane.c:526
 #: src/ui/panels/menus/encourage_menus_pane.c:154
 #: src/ui/panels/preferences/encourage_preferences_pane.c:136
-#: src/ui/panels/screen/encourage_screen_pane.c:256
-#: src/ui/panels/screen/encourage_screen_pane.c:822
+#: src/ui/panels/screen/encourage_screen_pane.c:257
+#: src/ui/panels/screen/encourage_screen_pane.c:823
 #: src/ui/panels/windows/encourage_windows_pane.c:1084
 #: src/ui/panels/windows/encourage_windows_pane.c:1398
 msgid "Applied"
@@ -349,8 +409,8 @@ msgstr "Sélectionnez une variable et attribuez-lui un nom unique."
 #: src/ui/panels/advanced/encourage_signal_bindings_pane.c:293
 #: src/ui/panels/advanced/encourage_signal_bindings_pane.c:368
 #: src/ui/panels/advanced/encourage_signal_bindings_pane.c:380
-msgid "Use Save to keep changes."
-msgstr "Utilisez « Enregistrer » pour conserver les modifications."
+msgid "Use Apply to keep changes."
+msgstr "Utilisez « Appliquer » pour conserver les modifications."
 
 #: src/ui/panels/advanced/encourage_advanced_pane.c:520
 msgid "Edit variable"
@@ -415,7 +475,7 @@ msgid "Time remaining"
 msgstr "Temps restant"
 
 #: src/ui/panels/advanced/encourage_battery_pane.c:134
-#: src/ui/panels/screen/encourage_screen_pane.c:175
+#: src/ui/panels/screen/encourage_screen_pane.c:176
 #, c-format
 msgid "%1.0f min"
 msgstr "%1.0f min"
@@ -428,8 +488,8 @@ msgstr "Charge restante"
 #: src/ui/panels/advanced/encourage_battery_pane.c:151
 #: src/ui/panels/appearance/encourage_appearance_fonts_pane.c:272
 #: src/ui/panels/file_manager/encourage_file_manager_pane.c:329
-#: src/ui/panels/screen/encourage_screen_pane.c:66
-#: src/ui/panels/screen/encourage_screen_pane.c:68
+#: src/ui/panels/screen/encourage_screen_pane.c:67
+#: src/ui/panels/screen/encourage_screen_pane.c:69
 #, c-format
 msgid "%1.0f %%"
 msgstr "%1.0f %%"
@@ -480,7 +540,7 @@ msgstr "Menu des paramètres"
 
 #: src/ui/panels/advanced/encourage_configuration_panel_pane.c:93
 msgid "Show configurations in menu"
-msgstr "Afficher (« Tout ») dans le menu principal"
+msgstr "Afficher « Tout » dans le menu principal"
 
 #: src/ui/panels/advanced/encourage_cpu_frequency_pane.c:49
 msgid "CPU Frequency is unavailable."
@@ -536,6 +596,8 @@ msgid "Signal and source"
 msgstr "Signal et source"
 
 #: src/ui/panels/advanced/encourage_signal_bindings_pane.c:325
+#: src/ui/panels/input/encourage_input_bindings_pane.c:888
+#: src/ui/panels/input/encourage_input_bindings_pane.c:928
 msgid "Action"
 msgstr "Action"
 
@@ -544,8 +606,8 @@ msgid "Stock signal bindings are unavailable."
 msgstr "Les raccourcis de signaux par défaut sont indisponibles."
 
 #: src/ui/panels/advanced/encourage_signal_bindings_pane.c:416
-msgid "Use Save to restore stock bindings."
-msgstr "Utilisez « Enregistrer » pour restaurer les raccourcis par défaut."
+msgid "Use Apply to restore stock bindings."
+msgstr "Utilisez « Appliquer » pour restaurer les raccourcis par défaut."
 
 #: src/ui/panels/advanced/encourage_signal_bindings_pane.c:452
 msgid "Signal bindings"
@@ -554,11 +616,6 @@ msgstr "Raccourcis des signaux"
 #: src/ui/panels/appearance/encourage_appearance_compositor_pane.c:195
 msgid "Could not save compositor settings."
 msgstr "Impossible d'enregistrer les paramètres du compositeur."
-
-#: src/ui/panels/appearance/encourage_appearance_compositor_pane.c:237
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1359
-msgid "Compositor"
-msgstr "Compositeur"
 
 #: src/ui/panels/appearance/encourage_appearance_compositor_pane.c:238
 msgid "Configure rendering, window styles, match rules, and diagnostics."
@@ -638,7 +695,7 @@ msgstr "Vider la plage mémoire (dump)"
 
 #: src/ui/panels/appearance/encourage_appearance_compositor_pane.c:294
 msgid "Grab X server during draw"
-msgstr "Accaparer le serveur pendant le dessin"
+msgstr "Accaparer le serveur X pendant le dessin"
 
 #: src/ui/panels/appearance/encourage_appearance_compositor_pane.c:295
 msgid "Initial draw timeout"
@@ -814,9 +871,8 @@ msgstr ""
 
 #: src/ui/panels/appearance/encourage_appearance_palette_pane.c:82
 #: src/ui/panels/appearance/encourage_appearance_palette_pane.c:101
-msgid "Use Save to keep palette changes."
-msgstr ""
-"Utilisez « Enregistrer » pour conserver les modifications de la palette."
+msgid "Use Apply to keep palette changes."
+msgstr "Utilisez « Appliquer » pour conserver les modifications de la palette."
 
 #: src/ui/panels/appearance/encourage_appearance_palette_pane.c:146
 msgid "Palette applied."
@@ -862,247 +918,341 @@ msgstr "Nouvelle palette…"
 msgid "Copy Active Palette…"
 msgstr "Copier la palette active…"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:217
+#: src/ui/panels/appearance/encourage_appearance_pane.c:218
 msgid "Replay preview"
 msgstr "Rejouer l'aperçu"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:262
+#: src/ui/panels/appearance/encourage_appearance_pane.c:263
 #: src/ui/panels/windows/encourage_windows_pane.c:640
 msgid "Animation duration"
 msgstr "Durée de l'animation"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:265
+#: src/ui/panels/appearance/encourage_appearance_pane.c:266
 msgid "Duration multiplier"
 msgstr "Coefficient multiplicateur"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:265
+#: src/ui/panels/appearance/encourage_appearance_pane.c:266
 #, c-format
 msgid "%1.1f x"
 msgstr "%1.1f x"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:311
-msgid "Choose file"
-msgstr "Choisir un fichier"
+#: src/ui/panels/appearance/encourage_appearance_pane.c:374
+msgid "Wallpaper preview unavailable."
+msgstr "Aperçu du fond d'écran indisponible."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:369
+#: src/ui/panels/appearance/encourage_appearance_pane.c:591
 msgid "The current desktop is unavailable."
 msgstr "Le bureau actuel est indisponible."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:378
-msgid "Choose an Enlightenment wallpaper (.edj)."
-msgstr "Choisir un fond d'écran (fichier EDJ)."
+#: src/ui/panels/appearance/encourage_appearance_pane.c:600
+msgid "Choose an image or an Enlightenment wallpaper (.edj)."
+msgstr "Choisir une image ou un fond d'écran pour Enlightenment (fichier EDJ)."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:601
-#: src/ui/panels/appearance/encourage_appearance_pane.c:632
-msgid "Wallpaper Gallery"
-msgstr "Collection de fonds d'écran"
+#: src/ui/panels/appearance/encourage_appearance_pane.c:609
+msgid "Could not keep the previous wallpaper in Personal Wallpapers."
+msgstr ""
+"Impossible de conserver le fond d'écran précédent dans les fonds d'écran "
+"personnels."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:630
+#: src/ui/panels/appearance/encourage_appearance_pane.c:621
+msgid "Could not save the wallpaper to Personal Wallpapers."
+msgstr ""
+"Impossible d'enregistrer le fond d'écran dans les fonds d'écran personnels ."
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1005
+msgid "No themes found."
+msgstr "Aucun thème disponible."
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1005
 msgid "No wallpapers found."
 msgstr "Aucun fond d'écran disponible."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:663
-#: src/ui/panels/screen/encourage_screen_pane.c:328
-msgid "Wallpaper"
-msgstr "Fond d'écran"
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1099
+msgid "Personal Themes"
+msgstr "Thèmes personnels"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:664
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1099
+msgid "Personal Wallpapers"
+msgstr "Fonds d'écran personnels"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1100
+msgid "Installed Themes"
+msgstr "Thèmes installés"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1100
+msgid "Installed Wallpapers"
+msgstr "Fonds d'écran installés"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1119
+msgid "Loading themes…"
+msgstr "Chargement des thèmes…"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1119
+msgid "Loading wallpapers…"
+msgstr "Chargement des fonds d'écran…"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1209
+msgid "Open Folder"
+msgstr "Ouvrir le fichier"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1209
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1329
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1526
+msgid "Use Wallpaper"
+msgstr "Utiliser le fond d'écran"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1293
+msgid "Select a wallpaper to preview it."
+msgstr "Sélectionnez un fond d'écran pour en prévisualiser l'apparence."
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1293
+msgid "No wallpapers in this folder."
+msgstr "Aucun fond d'écran dans ce dossier."
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1320
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1354
+msgid "Folder unavailable."
+msgstr "Dossier indisponible."
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1368
+msgid "Loading folder…"
+msgstr "Chargement du dossier…"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1479
+#: src/ui/panels/applications/encourage_applications_ordered_pane.c:470
+msgid "Up"
+msgstr "Monter"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1485
+msgid "Folder"
+msgstr "Dossier"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1525
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1533
+msgid "Choose Custom Wallpaper"
+msgstr "Choisir un fond d'écran personnalisé"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1586
+msgid "Wallpapers"
+msgstr "Fonds d'écran"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1587
+msgid "Choose Custom Wallpaper…"
+msgstr "Choisir un fond d'écran personnalisé…"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1590
+msgid "Preview and Options"
+msgstr "Aperçu et options"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1604
 msgid "Use theme wallpaper"
 msgstr "Utiliser le fond d'écran du thème"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:667
-#: src/ui/panels/screen/encourage_screen_pane.c:900
-msgid "Wallpaper file (.edj)"
-msgstr "Fichier de fond d'écran (EDJ)"
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1607
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1608
+msgid "Wallpaper file"
+msgstr "Fichier de fond d'écran"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:684
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1623
 msgid "Apply to"
 msgstr "Appliquer à"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:685
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1624
 msgid "All desktops"
 msgstr "Tous les bureaux"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:687
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1626
 msgid "This desktop"
 msgstr "Ce bureau"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:689
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1628
 msgid "This screen"
 msgstr "Cet écran"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:789
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1729
 msgid "Default border style"
 msgstr "Style de bordure par défaut"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:791
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1731
 msgid "Borderless"
 msgstr "Sans bordure"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1015
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1955
 msgid "GTK applications"
 msgstr "Applications GTK"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1018
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1958
 msgid "Enable X application settings"
 msgstr "Activer les paramètres de X pour les applications"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1020
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1960
 msgid "Match the Enlightenment theme if possible"
 msgstr "Suivre les spécifications du thème actuel de E"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1026
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1966
 #: src/ui/panels/launcher/encourage_everything_settings_pane.c:227
 msgid "Icons"
 msgstr "Icônes"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1031
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1971
 msgid "Enable icon theme for applications"
 msgstr "Utiliser ce thème d'icônes pour les applications"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1033
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1973
 msgid "Enable icon theme for Enlightenment"
 msgstr "Utiliser ce thème d'icônes pour Enlightenment"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1035
+#: src/ui/panels/appearance/encourage_appearance_pane.c:1975
 msgid "Preview"
 msgstr "Aperçu"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1137
-msgid "Choose Personal Theme"
-msgstr "Choisir un thème personnel"
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2109
+msgid "Default Theme"
+msgstr "Thème par défaut"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1145
-msgid "Choose System Theme"
-msgstr "Choisir un thème système"
-
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1153
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2130
 msgid "Import Theme File"
 msgstr "Importer un fichier de thème"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1184
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2161
 msgid "Choose a valid Enlightenment theme (.edj)."
 msgstr "Choisissez un thème (EDJ) valide pour E."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1209
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2188
 msgid ""
 "Could not import the theme. Check for an existing file with the same name."
 msgstr ""
 "Impossible d'importer le thème. Vérifiez s'il existe déjà un fichier portant "
 "le même nom."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1221
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2201
 msgid "Unable to save the theme."
 msgstr "Impossible d'enregistrer le thème."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1227
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2208
 msgid "Theme saved. Restart Enlightenment to refresh the desktop theme."
 msgstr ""
 "Thème enregistré. Relancez Enlightenment pour actualiser le thème du bureau."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1236
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2217
 msgid "Window preview"
 msgstr "Aperçu de la fenêtre"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1241
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2222
 msgid "Dialog preview"
 msgstr "Aperçu de la boîte de dialogue"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1247
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2228
 msgid "This is how dialogs look with the selected theme."
 msgstr ""
 "Voici à quoi ressemblent les boîtes de dialogue avec le thème sélectionné."
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1249
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2230
 msgid "OK"
 msgstr "OK"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1272
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2255
+msgid "Themes"
+msgstr "Thèmes"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2256
+msgid "Desktop Preview"
+msgstr "Aperçu du bureau"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2271
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2272
 msgid "Theme file"
 msgstr "Fichier de thème"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1293
-msgid "Desktop preview"
-msgstr "Aperçu du bureau"
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2280
+msgid "Choose Theme File…"
+msgstr "Choisir un autre fichier…"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1296
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2290
+msgid "Theme Samples"
+msgstr "Exemples de thèmes"
+
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2292
 msgid "Gadget samples"
 msgstr "Exemples de gadgets"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1348
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2344
 msgid "Current appearance"
 msgstr "Apparence actuelle"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1361
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2357
 msgid "Rendering engine: OpenGL"
 msgstr "Moteur de rendu : OpenGL"
 
-#: src/ui/panels/appearance/encourage_appearance_pane.c:1362
+#: src/ui/panels/appearance/encourage_appearance_pane.c:2358
 msgid "Rendering engine: Software"
 msgstr "Moteur de rendu : logiciel"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:271
-#: src/ui/panels/appearance/encourage_scaling_pane.c:272
+#: src/ui/panels/appearance/encourage_scaling_pane.c:286
+#: src/ui/panels/appearance/encourage_scaling_pane.c:287
 msgid "Examples"
 msgstr "Exemples"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:273
-#: src/ui/panels/appearance/encourage_scaling_pane.c:274
+#: src/ui/panels/appearance/encourage_scaling_pane.c:288
+#: src/ui/panels/appearance/encourage_scaling_pane.c:289
 #: src/ui/panels/windows/encourage_windows_pane.c:785
 msgid "Policy"
 msgstr "Gestion"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:275
+#: src/ui/panels/appearance/encourage_scaling_pane.c:290
 msgid "Don't scale"
 msgstr "Pas de mise à l'échelle"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:276
+#: src/ui/panels/appearance/encourage_scaling_pane.c:291
 msgid "Scale relative to screen DPI"
 msgstr "Échelle proportionnelle au DPI de l'écran"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:279
+#: src/ui/panels/appearance/encourage_scaling_pane.c:294
 msgid "Base DPI"
 msgstr "DPI de base"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:280
-#: src/ui/panels/appearance/encourage_scaling_pane.c:287
+#: src/ui/panels/appearance/encourage_scaling_pane.c:295
+#: src/ui/panels/appearance/encourage_scaling_pane.c:302
 #, c-format
 msgid "%.0f DPI"
 msgstr "%.0f DPI"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:281
+#: src/ui/panels/appearance/encourage_scaling_pane.c:296
 msgid "Custom scaling factor"
 msgstr "Facteur d'échelle personnalisé"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:282
+#: src/ui/panels/appearance/encourage_scaling_pane.c:297
 msgid "Custom factor"
 msgstr "Facteur personnalisé"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:283
-#: src/ui/panels/appearance/encourage_scaling_pane.c:294
-#: src/ui/panels/appearance/encourage_scaling_pane.c:296
+#: src/ui/panels/appearance/encourage_scaling_pane.c:298
+#: src/ui/panels/appearance/encourage_scaling_pane.c:309
+#: src/ui/panels/appearance/encourage_scaling_pane.c:311
 #, c-format
 msgid "%.2f×"
 msgstr "%.2f×"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:285
+#: src/ui/panels/appearance/encourage_scaling_pane.c:300
 msgid "Set application DPI"
 msgstr "Définir le DPI des applications"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:286
+#: src/ui/panels/appearance/encourage_scaling_pane.c:301
 msgid "Application base DPI"
 msgstr "DPI de base des applications"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:291
-#: src/ui/panels/appearance/encourage_scaling_pane.c:292
+#: src/ui/panels/appearance/encourage_scaling_pane.c:306
+#: src/ui/panels/appearance/encourage_scaling_pane.c:307
 msgid "Constraints"
 msgstr "Contraintes"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:293
+#: src/ui/panels/appearance/encourage_scaling_pane.c:308
 msgid "Minimum scaling factor"
 msgstr "Facteur d'échelle minimum"
 
-#: src/ui/panels/appearance/encourage_scaling_pane.c:295
+#: src/ui/panels/appearance/encourage_scaling_pane.c:310
 msgid "Maximum scaling factor"
 msgstr "Facteur d'échelle maximum"
 
@@ -1171,7 +1321,7 @@ msgstr "Impossible d'enregistrer la liste des applications."
 
 #: src/ui/panels/applications/encourage_applications_ordered_pane.c:364
 msgid "No system autostart entries found."
-msgstr ".Aucune entrée de démarrage automatique disponible."
+msgstr "Aucune entrée de démarrage automatique disponible."
 
 #: src/ui/panels/applications/encourage_applications_ordered_pane.c:364
 msgid "No applications available."
@@ -1192,10 +1342,6 @@ msgstr "Ajouter la sélection"
 #: src/ui/panels/applications/encourage_applications_ordered_pane.c:463
 msgid "Order"
 msgstr "Ordre"
-
-#: src/ui/panels/applications/encourage_applications_ordered_pane.c:470
-msgid "Up"
-msgstr "Monter"
 
 #: src/ui/panels/applications/encourage_applications_ordered_pane.c:471
 msgid "Down"
@@ -1254,7 +1400,7 @@ msgid ""
 "Manage personal launchers, favorites, and applications launched during "
 "desktop events."
 msgstr ""
-"Gérez vos lanceurs personnels, vos favoris et les applications lancées lors "
+"Gérer vos lanceurs personnels, vos favoris et les applications lancées lors "
 "d'événements sur le bureau."
 
 #: src/ui/panels/applications/encourage_applications_personal_pane.c:27
@@ -1389,8 +1535,8 @@ msgid "Remove Selected"
 msgstr "Supprimer la sélection"
 
 #: src/ui/panels/encourage_controls.c:569
-msgid "Save"
-msgstr "Enregistrer"
+msgid "Apply"
+msgstr "Appliquer"
 
 #: src/ui/panels/encourage_module_config.c:54
 msgid "Unable to reload the module."
@@ -1814,8 +1960,8 @@ msgstr "Gestionnaire de fichiers"
 msgid ""
 "Configure folder views, sorting, file operations, devices, and tooltips."
 msgstr ""
-"Configure l'affichage des dossiers, le tri, les opérations sur les fichiers, "
-"les périphériques et les infobulles."
+"Configurer l'affichage des dossiers, le tri, les opérations sur les "
+"fichiers, les périphériques et les infobulles."
 
 #: src/ui/panels/file_manager/encourage_file_manager_pane.c:252
 msgid "View"
@@ -1940,7 +2086,7 @@ msgid "Spring delay"
 msgstr "Délai de l'animation"
 
 #: src/ui/panels/file_manager/encourage_file_manager_pane.c:308
-#: src/ui/panels/screen/encourage_screen_pane.c:989
+#: src/ui/panels/screen/encourage_screen_pane.c:990
 #, c-format
 msgid "%1.0f seconds"
 msgstr "%1.0f secondes"
@@ -2013,69 +2159,155 @@ msgstr "La configuration du gestionnaire de fichiers est indisponible."
 msgid "File Icons"
 msgstr "Icônes de fichier"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:350
+#: src/ui/panels/input/encourage_input_bindings_pane.c:286
+#, c-format
+msgid "%u fingers · %.0f° · %.0f distance"
+msgstr "%u doigts · %.0f° · distance %.0f"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:313
+#: src/ui/panels/input/encourage_input_bindings_pane.c:872
+msgid "No swipe captured"
+msgstr "Aucun balayage capturé"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:370
+#, c-format
+msgid "%u-finger swipe"
+msgstr "Balayage à %u doigts"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:461
+msgid "Choose an action and capture a swipe or set its distance and tolerance."
+msgstr ""
+"Choisissez une action et capturez un balayage, ou définissez sa distance et "
+"sa tolérance."
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:475
 msgid "Use a nonzero direction and modifiers for vertical window bindings."
 msgstr ""
 "Utilisez une direction différente de zéro et des modificateurs pour les "
 "raccourcis verticaux de la fenêtre."
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:386
+#: src/ui/panels/input/encourage_input_bindings_pane.c:511
 msgid "Check the trigger, action and field values."
-msgstr "Vérifiez les valeurs du déclencheur, de l'action et du champ."
+msgstr "Vérifier les valeurs du déclencheur, de l'action et du champ."
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:447
+#: src/ui/panels/input/encourage_input_bindings_pane.c:594
 msgid "Choose Action"
 msgstr "Choisir une action"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:498
+#: src/ui/panels/input/encourage_input_bindings_pane.c:645
 msgid "That shortcut is already assigned."
 msgstr "Ce raccourci est déjà attribué."
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:621
-msgid "Trigger and Action"
-msgstr "Déclencheur et action"
+#: src/ui/panels/input/encourage_input_bindings_pane.c:761
+#: src/ui/panels/input/encourage_input_bindings_pane.c:784
+#: src/ui/panels/input/encourage_input_bindings_pane.c:877
+msgid "Capture Swipe…"
+msgstr "Capture du balayage…"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:662
-msgid "Capture Mouse Button…"
-msgstr "Capturer le bouton de souris…"
+#: src/ui/panels/input/encourage_input_bindings_pane.c:764
+msgid "No movement captured. Try again."
+msgstr "Aucun mouvement capturé. Réessayez."
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:662
-msgid "Capture Wheel Direction…"
-msgstr "Capturer la direction de la molette…"
+#: src/ui/panels/input/encourage_input_bindings_pane.c:773
+msgid "Swipe captured. Choose an action, then select Apply."
+msgstr ""
+"Balayage capturé. Choisissez une action, puis sélectionnez « Appliquer »."
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:669
+#: src/ui/panels/input/encourage_input_bindings_pane.c:802
+msgid "Enable Open input devices in Swipe Bindings and restart Enlightenment."
+msgstr ""
+"Activez « Ouvrir les périphériques d'entrée » dans les paramètres et "
+"relancez Enlightenment."
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:803
+msgid "No gesture-capable input device detected."
+msgstr ""
+"Aucun périphérique d’entrée prenant en charge les gestes n’a été détecté."
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:808
+msgid "Cancel Capture"
+msgstr "Annuler la capture"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:809
+msgid "Swipe on the touchpad to capture the gesture."
+msgstr "Effectuez un balayage sur le pavé tactile pour capturer le geste."
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:854
+msgid "Trigger"
+msgstr "Déclencheur"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:892
+#: src/ui/panels/input/encourage_input_bindings_pane.c:969
 msgid "Choose Action…"
 msgstr "Choisir une action…"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:745
+#: src/ui/panels/input/encourage_input_bindings_pane.c:898
+#: src/ui/panels/settings/encourage_settings_pane.c:125
+msgid "Advanced"
+msgstr "Avancé"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:961
+msgid "Capture Mouse Button…"
+msgstr "Capturer le bouton de souris…"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:961
+msgid "Capture Wheel Direction…"
+msgstr "Capturer la direction de la molette…"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1060
 msgid "Stock bindings are unavailable for this profile."
 msgstr "Les raccourcis par défaut sont indisponibles pour ce profil."
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:758
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1073
 msgid "Stock bindings restored."
 msgstr "Raccourcis par défaut restaurés."
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:788
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1103
 msgid "Wheel Bindings"
 msgstr "Raccourcis de la molette"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:854
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1143
+msgid "Restart Enlightenment to change swipe input."
+msgstr "Relancer Enlightenment pour changer le geste de balayage."
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1193
 msgid "Bindings"
 msgstr "Raccourcis"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:879
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1199
+msgid "Add…"
+msgstr "Ajouter…"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1202
+msgid "Add Manually…"
+msgstr "Ajouter manuellement…"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1225
+msgid "Swipe Input"
+msgstr "Geste de balayage"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1226
+msgid "Open input devices"
+msgstr "Ouvrir les périphériques d'entrée"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1228
+#: src/ui/panels/language/encourage_language_pane.c:311
+msgid "Restart Enlightenment"
+msgstr "Relancer Enlightenment"
+
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1236
 msgid "Wheel Bindings…"
 msgstr "Raccourcis de la molette…"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:882
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1239
 msgid "Screen Edge Options"
 msgstr "Options du bord d'écran"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:884
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1241
 msgid "Allow flipping across screens"
 msgstr "Autoriser le basculement entre les écrans"
 
-#: src/ui/panels/input/encourage_input_bindings_pane.c:886
+#: src/ui/panels/input/encourage_input_bindings_pane.c:1243
 msgid "Allow flipping over fullscreen windows"
 msgstr "Autoriser le basculement avec des fenêtres plein écran"
 
@@ -2154,7 +2386,7 @@ msgstr "Accélération de la souris"
 
 #: src/ui/panels/input/encourage_input_pane.c:174
 #: src/ui/panels/input/encourage_input_pane.c:184
-#: src/ui/panels/screen/encourage_screen_pane.c:1626
+#: src/ui/panels/screen/encourage_screen_pane.c:2409
 #, c-format
 msgid "%1.1f"
 msgstr "%1.1f"
@@ -2237,7 +2469,7 @@ msgstr "Agencement"
 
 #: src/ui/panels/input/encourage_keyboard_layouts_pane.c:574
 msgid "Check the keyboard model and option codes."
-msgstr "Vérifiez le modèle de clavier et les codes d'option."
+msgstr "Vérifier le modèle de clavier et les codes d'option."
 
 #: src/ui/panels/input/encourage_keyboard_layouts_pane.c:610
 msgid "Keyboard settings saved."
@@ -2279,7 +2511,9 @@ msgstr "%.0f touches/s"
 
 #: src/ui/panels/language/encourage_input_method_pane.c:158
 msgid "Select an input method or choose Disabled."
-msgstr "Sélectionnez une méthode de saisie ou choisissez de la désactiver."
+msgstr ""
+"Sélectionnez une méthode de saisie ou choisissez « Pas de méthode de "
+"saisie »."
 
 #: src/ui/panels/language/encourage_input_method_pane.c:168
 msgid "The selected input method profile is unavailable."
@@ -2307,7 +2541,7 @@ msgstr "Configurer la méthode de saisie sélectionnée"
 
 #: src/ui/panels/language/encourage_input_method_pane.c:589
 msgid "Personal Input Methods…"
-msgstr "Méthodes de saisie personnelle…"
+msgstr "Méthodes de saisie personnelles…"
 
 #: src/ui/panels/language/encourage_input_method_pane.c:590
 msgid "System Input Methods…"
@@ -2334,10 +2568,6 @@ msgstr "Langue du verrou d'écran enregistrée."
 #: src/ui/panels/language/encourage_language_pane.c:260
 msgid "Selection ready to save."
 msgstr "Sélection prête à être enregistrée."
-
-#: src/ui/panels/language/encourage_language_pane.c:311
-msgid "Restart Enlightenment"
-msgstr "Relancer Enlightenment"
 
 #: src/ui/panels/language/encourage_language_pane.c:345
 msgid "Language Selector"
@@ -2408,7 +2638,6 @@ msgid "Default"
 msgstr "Par défaut"
 
 #: src/ui/panels/launcher/encourage_everything_settings_pane.c:269
-#: src/ui/panels/screen/encourage_screen_pane.c:1586
 msgid "Enabled"
 msgstr "Activé"
 
@@ -2651,7 +2880,7 @@ msgstr "Presse-papiers"
 
 #: src/ui/panels/preferences/encourage_preferences_pane.c:171
 msgid "Use copy (Ctrl+C)"
-msgstr "Utiliser le tampon du presse-papiers (Ctrl+c)"
+msgstr "Utiliser le tampon du presse-papiers (Ctrl+C)"
 
 #: src/ui/panels/preferences/encourage_preferences_pane.c:172
 msgid "Use primary selection"
@@ -2691,415 +2920,529 @@ msgstr "Presse-papiers"
 msgid "Clipboard configuration is unavailable."
 msgstr "La configuration du presse-papiers est indisponible."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:63
+#: src/ui/panels/screen/encourage_screen_pane.c:64
 msgid "Brightness"
 msgstr "Luminosité"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:66
+#: src/ui/panels/screen/encourage_screen_pane.c:67
 msgid "Normal brightness"
 msgstr "Luminosité normale"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:68
+#: src/ui/panels/screen/encourage_screen_pane.c:69
 msgid "Dimmed brightness"
 msgstr "Luminosité diminuée"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:69
+#: src/ui/panels/screen/encourage_screen_pane.c:70
 msgid "Desktop monitor support (DDC)"
 msgstr "Prise en charge DDC du moniteur"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:70
+#: src/ui/panels/screen/encourage_screen_pane.c:71
 msgid "Idle dimming"
 msgstr "Réduction luminosité"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:72
+#: src/ui/panels/screen/encourage_screen_pane.c:73
 msgid "Dim when idle"
 msgstr "Atténuation si inactivité"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:74
+#: src/ui/panels/screen/encourage_screen_pane.c:75
 msgid "Idle delay"
 msgstr "Délai avant atténuation"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:77
+#: src/ui/panels/screen/encourage_screen_pane.c:78
 msgid "Idle delay on battery"
 msgstr "Délai avant atténuation sur batterie"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:80
+#: src/ui/panels/screen/encourage_screen_pane.c:81
 msgid "Fade duration"
 msgstr "Durée de la transition"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:152
+#: src/ui/panels/screen/encourage_screen_pane.c:153
 msgid "Blanking"
 msgstr "Extinction de l'écran"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:154
+#: src/ui/panels/screen/encourage_screen_pane.c:155
 msgid "Enable screen blanking"
 msgstr "Activer l'extinction de l'écran"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:155
+#: src/ui/panels/screen/encourage_screen_pane.c:156
 msgid "Use display power saving (DPMS)"
 msgstr "Activer l'économie d'énergie (DPMS)"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:157
+#: src/ui/panels/screen/encourage_screen_pane.c:158
 msgid "Blank after"
 msgstr "L'écran s'éteint après"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:157
+#: src/ui/panels/screen/encourage_screen_pane.c:158
 #, c-format
 msgid "%1.1f min"
 msgstr "%1.1f min"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:160
+#: src/ui/panels/screen/encourage_screen_pane.c:161
 msgid "Timeout while locked (0 uses normal timeout)"
 msgstr "Délai spécial en cas de verrouillage (0 signifie désactivé)"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:162
+#: src/ui/panels/screen/encourage_screen_pane.c:163
 msgid "Suspend on blank"
 msgstr "En veille quand l'écran s'éteint"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:164
+#: src/ui/panels/screen/encourage_screen_pane.c:165
 msgid "Suspend even on AC power"
 msgstr "Mise en veille même si branché sur secteur"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:166
+#: src/ui/panels/screen/encourage_screen_pane.c:167
 msgid "Hibernate instead of suspend"
 msgstr "Mise en hibernation plutôt qu'en veille"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:168
+#: src/ui/panels/screen/encourage_screen_pane.c:169
 msgid "Disable blanking for fullscreen windows"
 msgstr "Désactiver l'extinction pour les fenêtres en plein écran"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:169
+#: src/ui/panels/screen/encourage_screen_pane.c:170
 msgid "Suspend delay"
 msgstr "Délai avant mise en veille"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:172
+#: src/ui/panels/screen/encourage_screen_pane.c:173
 msgid "Hours"
 msgstr "Heures"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:172
+#: src/ui/panels/screen/encourage_screen_pane.c:173
 #, c-format
 msgid "%1.0f h"
 msgstr "%1.0f h"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:175
+#: src/ui/panels/screen/encourage_screen_pane.c:176
 msgid "Minutes"
 msgstr "Minutes"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:178
+#: src/ui/panels/screen/encourage_screen_pane.c:179
 msgid "Seconds"
 msgstr "Secondes"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:180
+#: src/ui/panels/screen/encourage_screen_pane.c:181
 msgid "Wakeups"
 msgstr "Réveils"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:182
+#: src/ui/panels/screen/encourage_screen_pane.c:183
 msgid "Wake on notification"
 msgstr "Réveil pour toute notification"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:183
+#: src/ui/panels/screen/encourage_screen_pane.c:184
 msgid "Wake on urgency"
 msgstr "Réveil pour notification d'urgence"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:231
+#: src/ui/panels/screen/encourage_screen_pane.c:232
 msgid "This desktop is no longer available."
 msgstr "Ce bureau n'existe plus."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:239
+#: src/ui/panels/screen/encourage_screen_pane.c:240
 msgid "Choose an absolute path to an Enlightenment wallpaper (.edj)."
 msgstr ""
 "Choisissez un chemin d'accès absolu vers un fond d'écran (EDJ) pour "
 "Enlightenment."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:284
+#: src/ui/panels/screen/encourage_screen_pane.c:285
 msgid "Choose wallpaper"
 msgstr "Choisir un fond d'écran"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:325
+#: src/ui/panels/screen/encourage_screen_pane.c:326
 msgid "Desktop name"
 msgstr "Nom du bureau"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:330
+#: src/ui/panels/screen/encourage_screen_pane.c:331
 msgid "Wallpaper file (.edj). Leave empty to use the default."
 msgstr ""
 "Fichier de fond d'écran (EDJ). Laissez ce champ vide pour utiliser celui par "
 "défaut."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:344
-#: src/ui/panels/screen/encourage_screen_pane.c:903
+#: src/ui/panels/screen/encourage_screen_pane.c:345
+#: src/ui/panels/screen/encourage_screen_pane.c:904
 msgid "Choose Wallpaper…"
 msgstr "Choisir un fond d'écran…"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:450
+#: src/ui/panels/screen/encourage_screen_pane.c:451
 msgid "Edit desktops"
 msgstr "Modifier les bureaux"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:517
+#: src/ui/panels/screen/encourage_screen_pane.c:518
 msgid "Desktop layout"
 msgstr "Disposition du bureau"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:519
+#: src/ui/panels/screen/encourage_screen_pane.c:520
 msgid "Columns"
 msgstr "Colonnes"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:521
+#: src/ui/panels/screen/encourage_screen_pane.c:522
 msgid "Rows"
 msgstr "Rangées"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:525
+#: src/ui/panels/screen/encourage_screen_pane.c:526
 msgid "Desktop switching"
 msgstr "Changement de bureau"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:528
+#: src/ui/panels/screen/encourage_screen_pane.c:529
 msgid "Switch desktops when dragging to the screen edge"
 msgstr "Changer de bureau lors du glissement d'éléments au bord de l'écran"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:529
+#: src/ui/panels/screen/encourage_screen_pane.c:530
 msgid "Wrap at the last desktop"
 msgstr "Navigation circulaire entre les bureaux"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:531
+#: src/ui/panels/screen/encourage_screen_pane.c:532
 msgid "Switching animation"
 msgstr "Animation du basculement"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:674
+#: src/ui/panels/screen/encourage_screen_pane.c:675
 msgid "Choose lock wallpaper"
 msgstr "Choisir un fond d'écran de verrouillage"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:714
+#: src/ui/panels/screen/encourage_screen_pane.c:715
 msgid "Choose a valid .edj wallpaper for each custom screen."
 msgstr ""
 "Choisissez un fond d'écran (EDJ) valide pour chaque écran personnalisé."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:762
+#: src/ui/panels/screen/encourage_screen_pane.c:763
 msgid "Enter a credential before applying this authentication method."
 msgstr ""
 "Saisissez un identifiant avant d'appliquer cette méthode d'authentification."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:771
+#: src/ui/panels/screen/encourage_screen_pane.c:772
 msgid "Enter a numeric PIN greater than zero."
 msgstr "Saisissez un code PIN numérique supérieur à zéro."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:843
+#: src/ui/panels/screen/encourage_screen_pane.c:844
 msgid "Keyboard layout"
 msgstr "Agencements du clavier"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:847
+#: src/ui/panels/screen/encourage_screen_pane.c:848
 msgid "Current layout"
 msgstr "Agencement actuel"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:906
+#: src/ui/panels/screen/encourage_screen_pane.c:901
+msgid "Wallpaper file (.edj)"
+msgstr "Fichier de fond d'écran (EDJ)"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:907
 msgid "Hide logo"
 msgstr "Masquer le logo"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:947
+#: src/ui/panels/screen/encourage_screen_pane.c:948
 msgid "Locking and authentication"
 msgstr "Verrouillage et authentification"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:949
+#: src/ui/panels/screen/encourage_screen_pane.c:950
 msgid "Lock on startup"
 msgstr "Verrouiller E au lancement"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:950
+#: src/ui/panels/screen/encourage_screen_pane.c:951
 msgid "Lock on suspend"
 msgstr "Verrouiller dès la mise en veille"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:951
+#: src/ui/panels/screen/encourage_screen_pane.c:952
 msgid "Use system authentication"
 msgstr "Utiliser l'authentification système"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:955
+#: src/ui/panels/screen/encourage_screen_pane.c:956
 msgid "Use personal screen lock password (insecure)"
 msgstr "Utiliser un mot de passe personnel (peu sûr)"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:958
+#: src/ui/panels/screen/encourage_screen_pane.c:959
 msgid "Use PIN (insecure)"
 msgstr "Utiliser un code PIN (peu sûr)"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:961
+#: src/ui/panels/screen/encourage_screen_pane.c:962
 msgid "Personal screen lock password"
 msgstr "Mot de passe personnel"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:963
+#: src/ui/panels/screen/encourage_screen_pane.c:964
 msgid "Enter password"
 msgstr "Saisissez le mot de passe"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:964
+#: src/ui/panels/screen/encourage_screen_pane.c:965
 msgid "PIN"
 msgstr "PIN"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:966
+#: src/ui/panels/screen/encourage_screen_pane.c:967
 msgid "Enter PIN"
 msgstr "Saisir PIN"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:973
+#: src/ui/panels/screen/encourage_screen_pane.c:974
 msgid "Login box"
 msgstr "Authentification"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:975
+#: src/ui/panels/screen/encourage_screen_pane.c:976
 msgid "Show on all screens"
 msgstr "Afficher sur tous les écrans"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:976
+#: src/ui/panels/screen/encourage_screen_pane.c:977
 msgid "Show on current screen"
 msgstr "Afficher sur l'écran actuel"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:984
+#: src/ui/panels/screen/encourage_screen_pane.c:985
 msgid "Timers"
 msgstr "Minuteurs"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:987
+#: src/ui/panels/screen/encourage_screen_pane.c:988
 msgid "Lock after blanking"
 msgstr "Le verrouillage suit l'extinction de l'écran après"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:989
+#: src/ui/panels/screen/encourage_screen_pane.c:990
 msgid "Delay after blanking"
 msgstr "Délai avant déclenchement"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1003
+#: src/ui/panels/screen/encourage_screen_pane.c:1004
 msgid "Lock screen wallpaper"
 msgstr "Fond d'écran de verrouillage"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1006
+#: src/ui/panels/screen/encourage_screen_pane.c:1007
 msgid "Theme lock screen"
 msgstr "Thème de l'écran de verrouillage"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1009
+#: src/ui/panels/screen/encourage_screen_pane.c:1010
 msgid "Theme wallpaper"
 msgstr "Fond d'écran du thème"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1012
+#: src/ui/panels/screen/encourage_screen_pane.c:1013
 msgid "Current wallpaper"
 msgstr "Fond d'écran actuel"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1015
+#: src/ui/panels/screen/encourage_screen_pane.c:1016
 msgid "Custom per screen"
-msgstr "Personnalisable par écran"
+msgstr "Personnalisé par écran"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1395
+#: src/ui/panels/screen/encourage_screen_pane.c:1152
+msgid "The connected displays changed. Reopen Screen Setup."
+msgstr "Les écrans connectés ont changé. Rouvrez « Affichage »."
+
+#: src/ui/panels/screen/encourage_screen_pane.c:1193
+#: src/ui/panels/screen/encourage_screen_pane.c:2060
+msgid "Keep at least one connected display enabled."
+msgstr "Conservez au moins un écran connecté activé."
+
+#: src/ui/panels/screen/encourage_screen_pane.c:1200
+msgid "Arrange displays so they only overlap when mirrored."
+msgstr ""
+"Disposez les écrans de manière à ce qu'ils ne se chevauchent que lorsqu'ils "
+"sont en mode miroir."
+
+#: src/ui/panels/screen/encourage_screen_pane.c:1447
 msgid "No modes reported by this display."
 msgstr "Cet écran ne signale aucun mode."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1470
-msgid "Rotation"
-msgstr "Rotation"
+#: src/ui/panels/screen/encourage_screen_pane.c:1458
+msgid "Resolution"
+msgstr "Résolution"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1521
+#: src/ui/panels/screen/encourage_screen_pane.c:1459
+msgid "Refresh Rate"
+msgstr "Taux de rafraîchissement"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:1497
+#: src/ui/panels/screen/encourage_screen_pane.c:1498
+msgid "Unavailable"
+msgstr "Indisponible"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:1528
+msgid "Orientation"
+msgstr "Orientation"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:1580
 msgid "Enable another display to set relative placement."
 msgstr "Activez un autre écran pour définir le positionnement relatif."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1542
-msgid "Save to apply the display placement."
-msgstr "Enregistrez pour appliquer le positionnement de l'écran."
+#: src/ui/panels/screen/encourage_screen_pane.c:1603
+msgid "Select Apply to confirm the display placement."
+msgstr ""
+"Sélectionnez « Appliquer » pour confirmer le positionnement de l'écran."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1572
-msgid "Laptop lid"
-msgstr "Capot du portable"
+#: src/ui/panels/screen/encourage_screen_pane.c:1734
+#, c-format
+msgid "<b>%s</b> · %d × %d · Primary"
+msgstr "<b>%s</b> · %d × %d · Primaire"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1573
-msgid "Backlight"
-msgstr "Rétroéclairage"
+#: src/ui/panels/screen/encourage_screen_pane.c:1735
+#, c-format
+msgid "<b>%s</b> · %d × %d"
+msgstr "<b>%s</b> · %d × %d"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1579
-msgid "Custom output label"
-msgstr "Étiquette de sortie personnalisée"
+#: src/ui/panels/screen/encourage_screen_pane.c:1987
+msgid "Could not update the arrangement."
+msgstr "Impossible d'actualiser la disposition."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1588
-msgid "Ignore disconnect"
-msgstr "Ignorer la déconnexion"
+#: src/ui/panels/screen/encourage_screen_pane.c:2013
+msgid "No edge placement fits the current arrangement."
+msgstr "Aucun placement de bord ne correspond à la disposition actuelle."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1590
-msgid "Priority"
-msgstr "Priorité"
+#: src/ui/panels/screen/encourage_screen_pane.c:2029
+msgid "Arrangement changed. Select Apply to confirm."
+msgstr "Disposition modifiée. Sélectionnez « Appliquer » pour confirmer."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1594
-msgid "Relative placement"
-msgstr "Positionnement relatif"
+#: src/ui/panels/screen/encourage_screen_pane.c:2107
+msgid "Display selection changed. Select Apply to confirm."
+msgstr "Affichage modifié. Sélectionnez « Appliquer » pour confirmer."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1607
-msgid "Reference Display"
-msgstr "Écran de référence"
+#: src/ui/panels/screen/encourage_screen_pane.c:2212
+msgid "Primary display changed. Select Apply to confirm."
+msgstr "Écran primaire modifié. Sélectionnez « Appliquer » pour confirmer."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1608
-msgid "No reference display"
-msgstr "Pas d'écran de référence"
+#: src/ui/panels/screen/encourage_screen_pane.c:2223
+msgid ""
+"Drag displays to snap their edges together. Select Apply when the "
+"arrangement is ready."
+msgstr ""
+"Faites glisser les écrans pour aligner leurs bords. Sélectionnez "
+"« Appliquer » lorsque la disposition est prête."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1625
-msgid "Alignment"
-msgstr "Alignement"
+#: src/ui/panels/screen/encourage_screen_pane.c:2224
+msgid "Select the display to change its settings."
+msgstr "Sélectionnez l'écran pour modifier ses paramètres."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1627
+#: src/ui/panels/screen/encourage_screen_pane.c:2294
+msgid "Display Settings…"
+msgstr "Paramètres d'affichage…"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2295
+msgid "Make Primary"
+msgstr "Définir comme primaire"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2306
+msgid "Mirror"
+msgstr "Miroir"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2306
+msgid "Left of"
+msgstr "À gauche de"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2307
+msgid "Right of"
+msgstr "À droite de"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2307
+msgid "Above"
+msgstr "Au-dessus"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2307
+msgid "Below"
+msgstr "Au-dessous"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2330
+msgid "Enable Display"
+msgstr "Activer l'affichage"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2343
 msgid "Custom scale"
 msgstr "Échelle personnalisée"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1630
+#: src/ui/panels/screen/encourage_screen_pane.c:2346
 msgid "Scale"
 msgstr "Échelle"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1630
+#: src/ui/panels/screen/encourage_screen_pane.c:2346
 #, c-format
 msgid "%1.1f ×"
 msgstr "%1.1f ×"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1652
+#: src/ui/panels/screen/encourage_screen_pane.c:2351
+msgid "Advanced Display Settings"
+msgstr "Paramètres d'affichage avancés"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2360
+msgid "Laptop lid"
+msgstr "Capot du portable"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2361
+msgid "Backlight"
+msgstr "Rétroéclairage"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2367
+msgid "Custom output label"
+msgstr "Étiquette de sortie personnalisée"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2374
+msgid "Ignore disconnect"
+msgstr "Ignorer la déconnexion"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2376
+msgid "Priority"
+msgstr "Priorité"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2377
+msgid "Relative placement"
+msgstr "Positionnement relatif"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2390
+msgid "Reference Display"
+msgstr "Écran de référence"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2391
+msgid "No reference display"
+msgstr "Pas d'écran de référence"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2408
+msgid "Alignment"
+msgstr "Alignement"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2428
 msgid "No connected displays are available."
 msgstr "Aucun écran connecté n'est disponible."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1670
-#: src/ui/panels/screen/encourage_screen_pane.c:1717
-msgid "Connected displays"
-msgstr "Écrans connectés"
+#: src/ui/panels/screen/encourage_screen_pane.c:2458
+msgid "Arrange Displays"
+msgstr "Organiser les écrans"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1675
+#: src/ui/panels/screen/encourage_screen_pane.c:2462
 msgid "Display policy"
 msgstr "Gestion des écrans"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1677
+#: src/ui/panels/screen/encourage_screen_pane.c:2464
 msgid "Restore on startup"
 msgstr "Restaurer au démarrage"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1678
+#: src/ui/panels/screen/encourage_screen_pane.c:2465
 msgid "Use command"
 msgstr "Utiliser commande"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1679
+#: src/ui/panels/screen/encourage_screen_pane.c:2466
 msgid "Use output"
 msgstr "Utiliser sortie"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1680
+#: src/ui/panels/screen/encourage_screen_pane.c:2467
 msgid "Handle hotplug events"
 msgstr "Branchement à chaud"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1681
+#: src/ui/panels/screen/encourage_screen_pane.c:2468
 msgid "Handle lid events"
 msgstr "Actions liées au capot"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1682
+#: src/ui/panels/screen/encourage_screen_pane.c:2469
 msgid "Hotplug response"
 msgstr "Réponse branchement à chaud"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1684
+#: src/ui/panels/screen/encourage_screen_pane.c:2471
 #: src/ui/panels/windows/encourage_windows_pane.c:210
 msgid "Ignore"
 msgstr "Ignorer"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1685
+#: src/ui/panels/screen/encourage_screen_pane.c:2472
 msgid "Extend"
 msgstr "Étendre"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1686
+#: src/ui/panels/screen/encourage_screen_pane.c:2473
 msgid "Clone"
 msgstr "Cloner"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1687
+#: src/ui/panels/screen/encourage_screen_pane.c:2474
 msgid "Ask"
 msgstr "Demander"
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1719
+#: src/ui/panels/screen/encourage_screen_pane.c:2505
+msgid "Connected displays"
+msgstr "Écrans connectés"
+
+#: src/ui/panels/screen/encourage_screen_pane.c:2507
 msgid "No display information available."
 msgstr "Aucune information sur l'écran n'est disponible."
 
-#: src/ui/panels/screen/encourage_screen_pane.c:1732
+#: src/ui/panels/screen/encourage_screen_pane.c:2520
 msgid "Virtual desktops and screen lock"
 msgstr "Bureaux virtuels et verrouillage"
 
@@ -3122,10 +3465,6 @@ msgstr "Comportement des fenêtres ordinaires"
 #: src/ui/panels/settings/encourage_settings_pane.c:116
 msgid "Default mode"
 msgstr "Mode par défaut"
-
-#: src/ui/panels/settings/encourage_settings_pane.c:125
-msgid "Advanced"
-msgstr "Avancé"
 
 #: src/ui/panels/settings/encourage_settings_pane.c:127
 msgid "Remember size and position of dialogs"
@@ -3156,10 +3495,9 @@ msgid "Available profiles"
 msgstr "Profils disponibles"
 
 #: src/ui/panels/settings/encourage_settings_pane.c:551
-msgid "Save switches to the selected profile and restarts Enlightenment."
+msgid "Apply switches to the selected profile and restarts Enlightenment."
 msgstr ""
-"Enregistre les modifications dans le profil sélectionné et relance "
-"Enlightenment."
+"Applique les modifications au profil sélectionné et relance Enlightenment."
 
 #: src/ui/panels/settings/encourage_settings_pane.c:563
 msgid "Add profile"
@@ -3563,7 +3901,7 @@ msgstr "Autoriser les fenêtres en dehors de l'écran"
 
 #: src/ui/panels/windows/encourage_windows_pane.c:657
 msgid "Keep windows within the visual screen limits"
-msgstr "Garder les fenêtres dans les limites de l'écran visible"
+msgstr "Conserver les fenêtres dans les limites de l'écran visible"
 
 #: src/ui/panels/windows/encourage_windows_pane.c:659
 msgid "Allow windows partly out of the visual screen limits"
@@ -3698,10 +4036,6 @@ msgstr "Suivi du bureau"
 #: src/ui/panels/windows/encourage_windows_pane.c:843
 msgid "Follow Iconify"
 msgstr "Suivi de la minimisation"
-
-#: src/ui/panels/windows/encourage_windows_pane.c:916
-msgid "Appearance"
-msgstr "Apparence"
 
 #: src/ui/panels/windows/encourage_windows_pane.c:918
 msgid "Large mode"
@@ -3861,10 +4195,10 @@ msgid "Choose at least one window identifier."
 msgstr "Spécifiez au moins un identifiant de fenêtre."
 
 #: src/ui/panels/windows/encourage_windows_pane.c:1371
-msgid "This rule matches multiple open windows. Select Save again to keep it."
+msgid "This rule matches multiple open windows. Select Apply again to keep it."
 msgstr ""
 "Cette règle correspond à plusieurs fenêtres ouvertes. Sélectionnez à nouveau "
-"« Enregistrer » pour la conserver."
+"« Appliquer » pour la conserver."
 
 #: src/ui/panels/windows/encourage_windows_pane.c:1446
 msgid "Window identifiers"
@@ -3913,3 +4247,44 @@ msgstr "Mémoriser les fenêtres du gestionnaire de fichiers de façon globale"
 #: src/ui/panels/windows/encourage_windows_pane.c:1658
 msgid "Window behavior"
 msgstr "Comportement des fenêtres"
+
+#~ msgid "›"
+#~ msgstr "›"
+
+#~ msgid ""
+#~ "<align=left><font_size=18><b>Enlightenment Settings</b></font_size></"
+#~ "align>"
+#~ msgstr ""
+#~ "<align=left><font_size=18><b>Configuration d'Enlightenment</b></"
+#~ "font_size></align>"
+
+#~ msgid ""
+#~ "<align=left>Choose a category on the left to make Enlightenment your own. "
+#~ "Personalize your desktop, set up your displays, and choose how your "
+#~ "applications behave.</align>"
+#~ msgstr ""
+#~ "<align=left>Choisissez une catégorie à gauche pour personnaliser "
+#~ "Enlightenment selon votre goût. Personnalisez votre bureau, configurez "
+#~ "vos écrans et choisissez le comportement de vos applications.</align>"
+
+#~ msgid ""
+#~ "<align=left>Copyright &copy; 2000-2026, by the Enlightenment Development "
+#~ "Team.<br/>All rights reserved.</align>"
+#~ msgstr ""
+#~ "<align=left>Copyright &copy; 2000-2026, par l'équipe de développement de "
+#~ "Enlightenment.<br/>Tous droits réservés.</align>"
+
+#~ msgid "Choose file"
+#~ msgstr "Choisir un fichier"
+
+#~ msgid "Wallpaper Gallery"
+#~ msgstr "Collection de fonds d'écran"
+
+#~ msgid "Choose System Theme"
+#~ msgstr "Choisir un thème système"
+
+#~ msgid "Save"
+#~ msgstr "Enregistrer"
+
+#~ msgid "Trigger and Action"
+#~ msgstr "Déclencheur et action"
